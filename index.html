@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafaela Soares · portfólio UGC</title>
+<meta name="description" content="Rafaela Soares, UGC creator de casa e decoração, fitness e tech. Vídeos criativos que prendem a atenção e convertem.">
+
+<!-- PRÉVIA DO LINK NO WHATSAPP
+     Depois de publicar, troque MEU-LINK (2 lugares) pelo endereço do site. Ex.: rafaelasoares.vercel.app -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rafaela Soares">
+<meta property="og:description" content="Eu sei comunicar o que a sua marca quer dizer e transformo isso em vídeos com uma edição e comunicação criativa que prende a atenção e converte.">
+<meta property="og:url" content="https://MEU-LINK/">
+<meta property="og:image" content="https://MEU-LINK/midia/capa.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap">
+
+<style>
+:root{
+  --creme:#FFFCF4; --vinho:#5E1A2F; --rosa:#FBC8EE; --azul:#B9C9F2;
+  --limao:#DDF06A; --coral:#F26B4A; --tinta:#2B1219; --cinza:#E9E6E1;
+  --serifa:"Instrument Serif",Georgia,serif;
+  --cursiva:"Mrs Saint Delafield","Segoe Script",cursive;
+  --texto:"DM Sans",system-ui,sans-serif;
+  --traco:1.5px solid var(--tinta);
+  --margem:32px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:63px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--tinta);font:400 15px/1.55 var(--texto);overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+[hidden]{display:none!important}
+.miolo{width:100%;max-width:1140px;margin:0 auto;padding-inline:var(--margem)}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.caixa-alta{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.cursiva{font-family:var(--cursiva);font-weight:400;-webkit-text-stroke:.6px currentColor}
+.titulo{font:400 clamp(32px,4vw,44px)/1.08 var(--serifa);text-wrap:balance}
+
+/* botões */
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:10px 20px;
+  border:var(--traco);background:transparent;color:var(--tinta);text-decoration:none;text-align:center;
+  font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.25;
+  transition:transform .15s,box-shadow .15s}
+.botao.cheio{background:var(--limao)}
+.botao svg{width:18px;height:18px;flex:none}
+.botao:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 var(--tinta)}
+.botao:active{transform:none;box-shadow:none}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+
+/* lacunas: espaço listrado esperando conteúdo */
+.lacuna{background:repeating-linear-gradient(135deg,#fff 0 10px,#f3e4ea 10px 20px);color:var(--tinta)}
+.lacuna-midia{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  padding:10px;text-align:center;font:500 12.5px/1.35 var(--texto)}
+.lacuna-midia .icone{font-size:24px;line-height:1}
+.lacuna-midia p{background:#fff;padding:3px 7px;overflow-wrap:anywhere}
+.lacuna-midia .arquivo{font-size:12px;font-weight:700}
+.lacuna-texto{display:inline-block;padding:6px 10px;border:1.5px dashed var(--vinho);font:500 13px/1.45 var(--texto);letter-spacing:0;text-transform:none}
+
+/* adesivos */
+.adesivo{position:absolute;z-index:6;font-size:44px;line-height:1;pointer-events:none;user-select:none;
+  animation:balanca 5s ease-in-out infinite alternate}
+.adesivo span{display:block;filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 3px 3px rgba(43,18,25,.35))}
+@keyframes balanca{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* topo */
+.agenda{background:var(--limao);text-align:center;padding:7px 12px}
+.menu{position:sticky;top:0;z-index:50;background:var(--rosa);border-block:var(--traco)}
+.menu .miolo{display:flex;align-items:center;gap:26px;min-height:62px}
+.logo{font-size:44px;line-height:1;text-decoration:none;color:var(--vinho);margin-right:auto;padding:12px 8px 0 0;white-space:nowrap}
+.links{display:flex;align-items:center;gap:24px}
+.links a:not(.botao){font:400 18px/1.2 var(--serifa);text-decoration:none;white-space:nowrap}
+.links a:not(.botao):hover{text-decoration:underline;text-underline-offset:5px}
+.links .botao{min-height:40px;padding:8px 14px;white-space:nowrap}
+.abre-menu{display:none}
+
+/* 1. capa */
+.capa{overflow:clip}
+.capa .miolo{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:44px;align-items:center;padding-block:30px 46px}
+.nome{font-size:clamp(116px,13.2vw,172px);line-height:.84;color:var(--vinho);transform:rotate(-5deg);transform-origin:left center;
+  padding:.16em 0 0 .06em;-webkit-text-stroke-width:1.3px}
+.nome span{display:block;white-space:nowrap}
+.nome span+span{padding-left:.6em}
+.linha-nichos{font:400 25px/1.2 var(--serifa);margin:8px 0 10px}
+.frase{max-width:50ch;font-size:16px}
+.provas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0;max-width:470px}
+.prova{background:var(--rosa);border:var(--traco);padding:9px 11px}
+.prova b{display:block;font:400 28px/1.1 var(--serifa)}
+.prova span{font-size:12.5px;line-height:1.3;display:block}
+.prova.lacuna{background:repeating-linear-gradient(135deg,#fff 0 10px,var(--rosa) 10px 20px);border-style:dashed}
+.prova.lacuna b,.prova.lacuna span{background:#fff;width:fit-content;padding-inline:4px}
+
+.cena{position:relative;width:100%;max-width:540px;margin-inline:auto;aspect-ratio:1/1.01}
+.polaroid-capa{position:absolute;top:1%;left:7%;width:41%;aspect-ratio:.86;background:#fff;padding:3% 3% 11%;border:1px solid #d9cfd2;
+  box-shadow:0 8px 18px rgba(43,18,25,.2);transform:rotate(-9deg)}
+.camera{position:absolute;z-index:3;top:37%;left:0;width:78%;aspect-ratio:1.4;transform:rotate(-3deg);border-radius:24px;padding:4.2%;
+  display:grid;grid-template-columns:1fr 21%;gap:4%;
+  background:linear-gradient(160deg,#fafafb 0%,#d3d5da 30%,#eeeff1 52%,#b3b6bd 100%);border:var(--traco);
+  box-shadow:inset 0 2px 0 #fff,inset 0 -7px 12px rgba(60,62,72,.3),0 18px 30px rgba(43,18,25,.28)}
+.camera::before,.camera::after{content:"";position:absolute;z-index:-1;bottom:100%;border:var(--traco);border-bottom:0;border-radius:7px 7px 0 0;background:linear-gradient(#f5f5f6,#a9acb3)}
+.camera::before{right:12%;width:15%;height:13px}
+.camera::after{right:32%;width:8%;height:8px}
+.visor{position:relative;min-width:0;min-height:0;border:7px solid #1b1a1d;border-radius:12px;overflow:hidden;background:#1b1a1d}
+.visor>:first-child{position:absolute;inset:0}
+.visor .rec{position:absolute;z-index:2;top:6px;left:7px;background:rgba(27,26,29,.82);color:#fff;font-size:12px;font-weight:600;line-height:1;padding:4px 6px;border-radius:4px}
+.visor .rec i{color:#ff6b57;font-style:normal}
+.comandos{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding-block:4%}
+.comandos i{display:block;border-radius:50%;border:1.5px solid #6f727a;background:linear-gradient(145deg,#fff,#a7aab2)}
+.comandos .roda{width:62%;aspect-ratio:1;background:repeating-conic-gradient(#8b8e96 0 9deg,#dcdee2 9deg 18deg)}
+.comandos .cruz{width:88%;aspect-ratio:1;display:grid;place-items:center}
+.comandos .cruz::after{content:"";width:40%;aspect-ratio:1;border-radius:50%;border:1.5px solid #6f727a;background:#e9eaec}
+.comandos .par{display:flex;gap:10%;width:90%;border:0;background:none;border-radius:0}
+.comandos .par i{flex:1;aspect-ratio:1}
+.tirinha{position:absolute;z-index:4;top:3%;right:0;width:22%;background:#141213;padding:2% 2% 5%;display:grid;gap:7px;transform:rotate(5deg);box-shadow:0 10px 20px rgba(43,18,25,.32)}
+.tirinha>div{aspect-ratio:.95;overflow:hidden;background:#333}
+.tirinha img{filter:grayscale(1) contrast(1.12)}
+.tirinha .lacuna-midia{filter:grayscale(1)}
+.tirinha .repete-1 img{transform:scale(1.25)}
+.tirinha .repete-2 img{transform:scale(1.5) scaleX(-1)}
+.selo{position:absolute;z-index:5;right:1%;bottom:0;width:142px;height:142px;border-radius:50%;background:var(--coral);border:2px solid #000;display:grid;place-items:center}
+.selo svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 18s linear infinite}
+.selo text{font:700 13px var(--texto);fill:var(--tinta)}
+.selo b{font-size:42px;line-height:1}
+
+/* faixas que rolam */
+.faixa{overflow:hidden;border-block:var(--traco)}
+.trilho{display:flex;width:max-content;animation:rola var(--tempo,50s) linear infinite}
+.trilho ul{display:flex;align-items:center;flex:none}
+.trilho li{display:flex;align-items:center;white-space:nowrap}
+.faixa:hover .trilho{animation-play-state:paused}
+@keyframes rola{to{transform:translateX(-50%)}}
+.formatos{background:var(--azul)}
+.formatos li{font:400 27px/1 var(--serifa);padding-block:13px}
+.formatos li::after{content:"/";margin-inline:18px}
+.atendidas{background:var(--creme);border-top:0}
+.atendidas .trilho{padding-block:14px}
+.atendidas li{font:400 20px/1 var(--serifa);padding-inline:22px}
+.atendidas img,.marcas-vinho img{width:auto;height:30px;max-width:130px;object-fit:contain}
+.atendidas .caixa-alta{text-align:center;padding-top:12px}
+
+/* 2. sobre */
+.sobre{background:var(--vinho);color:var(--creme);padding-block:64px 76px}
+.sobre .titulo{max-width:27ch;margin:0 auto 54px;text-align:center;line-height:1.42}
+.sobre .titulo .cursiva{font-size:2.15em;line-height:0;padding-inline:.06em}
+.olho{color:var(--rosa)} .paixao{color:var(--limao)}
+.ondulado{position:relative;background:var(--creme);color:var(--tinta);max-width:1000px;margin:18px auto;padding:34px 48px;
+  display:grid;grid-template-columns:270px minmax(0,1fr);gap:60px;align-items:center}
+.ondulado::before,.ondulado::after{content:"";position:absolute;left:0;right:0;height:18px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='18' viewBox='0 0 60 18'%3E%3Cpath d='M0 9Q15-7 30 9T60 9V18H0Z' fill='%23FFFCF4'/%3E%3C/svg%3E") 0 0/60px 18px round}
+.ondulado::before{bottom:calc(100% - 1px)}
+.ondulado::after{top:calc(100% - 1px);transform:rotate(180deg)}
+.celular{position:relative;width:236px;margin:8px auto;transform:rotate(-6deg)}
+.aparelho{position:relative;aspect-ratio:9/18.6;border-radius:38px;border:10px solid #171315;background:#171315;overflow:hidden;box-shadow:0 0 0 2px #8d8388,0 18px 30px rgba(43,18,25,.3)}
+.aparelho::after{content:"";position:absolute;top:10px;left:50%;width:74px;height:21px;margin-left:-37px;border-radius:20px;background:#171315}
+.etiqueta-eu{position:absolute;z-index:3;right:-34px;bottom:46px;background:var(--limao);border:var(--traco);font-size:44px;line-height:.8;padding:15px 18px 5px;transform:rotate(9deg);white-space:nowrap}
+.ficha>*{padding-block:14px;border-bottom:2px dotted var(--vinho)}
+.ficha>:first-child{padding-top:0}
+.ficha>:last-child{border-bottom:0;padding-bottom:0}
+.prazer{display:inline-block;background:var(--rosa);border:var(--traco);font:400 22px/1 var(--serifa);padding:6px 14px 8px;transform:rotate(-2deg)}
+.ficha .meu-nome{font-size:68px;line-height:.7;color:var(--vinho);padding-block:22px 8px}
+.quem{display:grid;gap:9px}
+.ficha .meus-nichos{font-size:44px;line-height:.86;color:var(--vinho);padding-block:18px 8px}
+.rotulo{display:block;color:var(--vinho);margin-bottom:6px}
+.diferenciais{display:grid;gap:6px}
+.diferenciais li{display:grid;grid-template-columns:20px 1fr}
+.diferenciais li::before{content:"✦";color:var(--vinho)}
+.formada{display:inline-block;border:var(--traco);background:var(--azul);padding:8px 13px;font-weight:600;font-size:13.5px}
+
+/* 3. destaques */
+.destaques{padding-block:66px 76px}
+.titulo-cursivo{font-size:clamp(74px,9vw,112px);line-height:.66;color:var(--vinho);text-align:center;padding-top:.2em;-webkit-text-stroke-width:1px}
+.destaques .sub{text-align:center;margin:12px 0 52px;font-size:16px}
+.cartoes{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:28px;align-items:center;max-width:930px;margin-inline:auto}
+.cartao{position:relative;border:2px solid #000;padding:14px 14px 18px;background:var(--azul);min-width:0}
+.cartao:nth-child(1){order:2;background:var(--limao);border-radius:8px}
+.cartao:nth-child(2){order:1;border-radius:44px;padding:18px 18px 24px}
+.cartao:nth-child(3){order:3;background:var(--rosa);border-radius:14px}
+.cartao:nth-child(2) .quadro{border-radius:28px}
+.cartao .adesivo{top:-30px;right:12px;font-size:50px}
+.cartao h3{font:400 24px/1.12 var(--serifa);margin:14px 0 9px}
+.cartao:nth-child(1) h3{font-size:29px}
+.etiquetas{display:flex;flex-wrap:wrap;gap:6px}
+.etiquetas li{border:var(--traco);background:var(--creme);padding:3px 9px;font-size:12.5px;font-weight:600}
+.etiquetas .lacuna{border-style:dashed}
+.resultado{position:absolute;z-index:5;left:-10px;top:26px;background:var(--coral);border:2px solid #000;padding:7px 13px;font-weight:700;font-size:15px;transform:rotate(-6deg)}
+.quadro{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:var(--traco);background:var(--tinta);overflow:hidden}
+.quadro video{pointer-events:none}
+.quadro .toca{position:absolute;left:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:var(--creme);border:var(--traco);display:grid;place-items:center;font-size:14px;line-height:1;padding-left:3px}
+
+/* 4. nichos */
+.nichos-topo{background:var(--vinho);color:var(--creme);text-align:center;padding-block:58px 50px}
+.escolha{display:block;color:var(--coral);font-size:76px;line-height:.62;padding-top:18px}
+.atalhos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 30px;margin-top:22px}
+.atalhos a{display:inline-block;font:400 22px/1.2 var(--serifa);text-decoration:none;padding:8px 2px}
+.atalhos a::before{content:"○";margin-right:9px;font-family:var(--texto);font-size:17px}
+.atalhos a:hover::before,.atalhos a:focus-visible::before{content:"●"}
+.pagina{border-top:2px solid #000;padding-block:44px 38px;background:var(--cinza)}
+.pagina:nth-child(3n+2){background:var(--rosa)}
+.pagina:nth-child(3n){background:var(--azul)}
+.pagina-topo{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px 22px}
+.pagina-topo>div:first-child{margin-right:auto}
+.numero{display:inline-block;border:var(--traco);padding:3px 11px;margin-bottom:10px}
+.quantos{display:block;font-size:46px;line-height:.75;color:var(--vinho);padding-top:14px}
+.setas{display:flex;gap:10px}
+.seta{width:46px;height:46px;padding:0;border:var(--traco);background:var(--limao);font-size:20px;line-height:1;transition:transform .15s,box-shadow .15s}
+.seta:not(:disabled):hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--tinta)}
+.seta:disabled{background:transparent;opacity:.45;cursor:default}
+.aviso{margin-top:14px;font-size:13px}
+.carrossel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel.arrastando{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.videos{--vao:24px;--ver:4;gap:var(--vao);padding:26px 12px 30px;margin-inline:-12px;scroll-padding-inline:12px}
+.polaroid{flex:0 0 calc((100% - var(--vao)*(var(--ver) - 1))/var(--ver));scroll-snap-align:start;background:#fff;border:1px solid #cdc2c6;
+  padding:11px 11px 14px;box-shadow:0 7px 15px rgba(43,18,25,.18);transform:rotate(-1.6deg)}
+.polaroid:nth-child(even){transform:rotate(1.5deg)}
+.polaroid:nth-child(3n){transform:rotate(-.7deg)}
+.polaroid figcaption{font-size:38px;line-height:.72;text-align:center;color:var(--vinho);padding:20px 4px 2px;overflow-wrap:anywhere}
+
+/* 5. marcas */
+.falam{background:var(--coral);border-top:2px solid #000;padding-block:62px 46px}
+.falam-topo{display:flex;align-items:flex-end;gap:16px;margin-bottom:26px}
+.falam-topo h2{margin-right:auto}
+.elogio{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:230px}
+.elogio blockquote{font:400 clamp(25px,3.5vw,40px)/1.18 var(--serifa);max-width:27em;text-wrap:pretty}
+.elogio .vazio{min-height:150px;border:2px dashed var(--tinta);display:grid;place-items:center;text-align:center;padding:18px}
+.elogio .vazio p{background:#fff;padding:5px 12px;font:400 23px/1.25 var(--serifa)}
+.elogio .print{width:auto;height:auto;max-width:100%;max-height:380px;border:var(--traco);align-self:flex-start}
+.elogio .marca{font-size:52px;line-height:.7;padding-top:12px}
+.elogio .detalhe{display:block;font-size:14px;font-weight:500}
+.pontos{display:flex;justify-content:center;margin-top:16px}
+.pontos button{width:32px;height:32px;padding:0;border:0;background:none;display:grid;place-items:center}
+.pontos button::before{content:"";width:12px;height:12px;border-radius:50%;border:var(--traco)}
+.pontos button[aria-current=true]::before{background:var(--tinta)}
+.marcas-vinho{background:var(--vinho);color:var(--creme);border-block:2px solid #000;padding-block:20px 22px}
+.marcas-vinho .caixa-alta{text-align:center;margin-bottom:14px}
+.marcas-vinho li{font:400 33px/1.1 var(--serifa)}
+.marcas-vinho li::after{content:"✦";margin-inline:24px;font-size:17px;color:var(--limao)}
+.marcas-vinho img{height:40px;background:var(--creme);padding:5px 9px}
+
+/* 6. contato */
+.contato{padding-block:62px 72px}
+.contato .titulo-cursivo{padding-bottom:.26em}
+.contato .botoes{justify-content:center;margin-top:20px}
+.contato .botoes .cheio{min-height:54px;padding-inline:28px;font-size:14px}
+.por-email{text-align:center;margin-top:14px;overflow-wrap:anywhere}
+.orcamento{max-width:760px;margin:42px auto 0;border:2px solid #000;background:var(--creme);box-shadow:7px 7px 0 var(--rosa);padding:28px 32px 30px}
+.orcamento .conversa{font:400 26px/1.95 var(--serifa)}
+.orcamento input:not([name=_gotcha]){font:400 23px/1.2 var(--serifa);color:var(--vinho);background:transparent;border:0;border-bottom:2px dotted var(--vinho);border-radius:0;padding:2px 6px;width:9.5em;max-width:100%}
+.orcamento input::placeholder{color:#86606c;opacity:1}
+.orcamento input:focus{outline:0;background:var(--limao);border-bottom-style:solid}
+.orcamento .botao{margin-top:18px}
+.gotcha{display:none}
+.recado{font:400 32px/1.2 var(--serifa);text-align:center;padding:22px 0}
+.falhou{margin-top:18px;padding-top:16px;border-top:2px dotted var(--vinho)}
+.duvidas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:52px}
+.duvida{border:var(--traco);padding:18px;background:var(--rosa)}
+.duvida:nth-child(2){background:var(--azul)} .duvida:nth-child(3){background:var(--limao)} .duvida:nth-child(4){background:#fff}
+.duvida h3{font:400 22px/1.15 var(--serifa);margin-bottom:10px}
+.rodape{background:var(--rosa);border-top:var(--traco);text-align:center;padding:32px 80px 34px}
+.rodape .cursiva{font-size:74px;line-height:.7;color:var(--vinho);padding:16px 0 26px}
+
+/* botão fixo */
+.fixo{position:fixed;z-index:40;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));width:48px;height:48px;border-radius:50%;
+  display:grid;place-items:center;background:var(--limao);border:var(--traco);color:var(--tinta);transition:transform .15s,box-shadow .15s}
+.fixo svg{width:25px;height:25px}
+.fixo:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--tinta)}
+
+/* player */
+.player{border:0;padding:0;background:transparent;max-width:none;max-height:none;overflow:visible;margin:auto}
+.player::backdrop{background:rgba(43,18,25,.88)}
+.player video{width:min(92vw,calc(86dvh*9/16));height:auto;aspect-ratio:9/16;object-fit:contain;background:#000;border:2px solid var(--creme)}
+.fecha{position:absolute;z-index:2;top:-20px;right:-12px;width:46px;height:46px;padding:0;border-radius:50%;border:2px solid #000;background:var(--limao);font-size:20px;line-height:1}
+
+@media (max-width:1020px){
+  .abre-menu{display:inline-flex;min-height:44px;padding:8px 15px}
+  .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--rosa);border-block:var(--traco);padding:8px var(--margem) 20px}
+  .links.aberto{display:flex}
+  .links a:not(.botao){font-size:23px;padding:12px 0;border-bottom:1px solid rgba(43,18,25,.25)}
+  .links .botao{margin-top:16px;min-height:46px}
+  .duvidas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .videos{--ver:2}
+}
+@media (max-width:820px){
+  .capa .miolo{grid-template-columns:minmax(0,1fr);gap:30px}
+  .nome{font-size:clamp(112px,31vw,176px)}
+  .cartoes{gap:16px}
+  .ondulado{grid-template-columns:minmax(0,1fr);gap:36px;padding:34px 30px}
+}
+@media (max-width:520px){
+  :root{--margem:16px}
+  .capa .miolo{padding-block:18px 40px}
+  .linha-nichos{font-size:23px}
+  .provas{gap:8px}
+  .prova{padding:8px}
+  .prova b{font-size:24px}
+  .capa .botao{width:100%}
+  .selo{width:118px;height:118px}
+  .selo b{font-size:34px}
+  .camera{border-radius:18px;padding:3.6%}
+  .visor{border-width:5px}
+  .visor .lacuna-midia{padding:28px 6px 4px;gap:4px;font-size:12px;line-height:1.25}
+  .visor .icone,.visor .arquivo{display:none}
+  .adesivo{font-size:36px}
+  .formatos li{font-size:23px}
+  .sobre{padding-block:48px 60px}
+  .ondulado{padding:28px 18px}
+  .ficha .meu-nome{font-size:60px}
+  .celular{width:210px}
+  .destaques{padding-block:50px 48px}
+  .destaques .sub{margin-bottom:14px}
+  .cartoes{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-16px;padding:40px 16px 12px;scroll-padding-inline:16px}
+  .cartoes::-webkit-scrollbar{display:none}
+  .cartao,.cartao:nth-child(n){flex:0 0 78%;order:0;scroll-snap-align:center;align-self:flex-start}
+  .cartao:nth-child(1) h3{font-size:25px}
+  .resultado{left:-6px}
+  .ponto{display:none}
+  .titulo-cursivo{line-height:.82}
+  .videos{--ver:1;--vao:18px;padding-inline:16px;margin-inline:-16px;scroll-padding-inline:16px}
+  .polaroid{flex-basis:76%}
+  .pagina{padding-block:34px 26px}
+  .falam-topo{flex-wrap:wrap}
+  .contato .botoes .botao{width:100%}
+  .orcamento{padding:22px 18px 24px;box-shadow:5px 5px 0 var(--rosa)}
+  .orcamento .conversa{font-size:23px;line-height:1.8}
+  .orcamento input:not([name=_gotcha]){width:100%}
+  .duvidas{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .trilho{width:auto}
+  .trilho ul{flex-wrap:wrap;justify-content:center;row-gap:8px;flex:1}
+  .trilho .copia{display:none!important}
+}
+</style>
+</head>
+<body>
+
+<p class="agenda caixa-alta">✦ Agenda aberta pra novas marcas ✦</p>
+<header class="menu"><div class="miolo" id="menu"></div></header>
+
+<main>
+  <section class="capa" id="inicio"><div class="miolo" id="capa"></div></section>
+  <div class="faixa formatos" id="faixa-formatos"></div>
+
+  <section class="sobre" id="sobre"><div class="miolo" id="sobre-conteudo"></div></section>
+  <div class="faixa atendidas" id="faixa-marcas"></div>
+
+  <section class="destaques" id="destaques"><div class="miolo" id="destaques-conteudo"></div></section>
+
+  <section id="nichos">
+    <div class="nichos-topo"><div class="miolo" id="nichos-topo"></div></div>
+    <div id="paginas"></div>
+  </section>
+
+  <section id="marcas">
+    <div class="falam"><div class="miolo" id="elogios"></div></div>
+    <div class="marcas-vinho" id="lista-marcas"></div>
+  </section>
+
+  <section class="contato" id="contato"><div class="miolo" id="contato-conteudo"></div></section>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+
+<dialog class="player" id="player" aria-label="Vídeo">
+  <button class="fecha" type="button" aria-label="Fechar vídeo">✕</button>
+  <video controls playsinline></video>
+</dialog>
+
+<noscript><p style="padding:24px;text-align:center">Ative o JavaScript do navegador pra ver o portfólio.</p></noscript>
+
+<script>
+/* ==========================================================
+   MOTOR DA PÁGINA. Não precisa mexer aqui.
+   Seus dados ficam no objeto DADOS, no FIM deste arquivo.
+   ========================================================== */
+const MENOS_MOVIMENTO = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const TEM_MOUSE = matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+const $ = id => document.getElementById(id);
+
+// cria um elemento: el("p", {class:"x"}, "texto", outroElemento)
+function el(tag, atributos, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(atributos || {})) {
+    if (v === false || v == null) continue;
+    if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  e.append(...filhos.flat().filter(f => f != null && f !== false));
+  return e;
+}
+function svg(codigo) {
+  const t = document.createElement("template");
+  t.innerHTML = codigo;
+  return t.content.firstElementChild;
+}
+const ICONE_WHATS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.2-4.3a8.6 8.6 0 1 1 3.2 3.1z"/><path d="M8.6 8.2c-.5 3.5 3.6 7.6 7.1 7.1l.6-1.8-2.2-1.2-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1.2-2.2z" fill="currentColor" stroke-width="1"/></svg>';
+const ICONE_EMAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5h18v13H3zM3 6l9 7 9-7"/></svg>';
+const ICONE_INSTA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg>';
+
+const semAcento = t => String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const apelido = t => semAcento(t).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const caminho = c => encodeURI(c).replace(/#/g, "%23").replace(/%25([0-9a-f]{2})/gi, "%$1");
+const juntar = lista => lista.length < 2 ? lista.join("") : lista.slice(0, -1).join(", ") + " e " + lista[lista.length - 1];
+const linkDeRede = v => /(instagram|tiktok|drive\.google|youtube|youtu\.be)/i.test(v || "") && /^(https?:|www\.)/i.test(v);
+
+function lacuna(dica, arquivo, icone) {
+  return el("div", {class: "lacuna lacuna-midia"},
+    el("span", {class: "icone", "aria-hidden": "true"}, icone || "📷"),
+    dica && el("p", {}, dica),
+    arquivo && el("p", {class: "arquivo"}, arquivo));
+}
+const lacunaTexto = dica => el("span", {class: "lacuna lacuna-texto"}, "✎ " + dica);
+
+// Foto: tenta cada caminho da lista; se nenhum existir, vira lacuna listrada
+function foto(caminhos, alt, dica, arquivo) {
+  const caixa = el("div", {style: "width:100%;height:100%"});
+  const fila = caminhos.filter(Boolean);
+  const tentar = () => {
+    const src = fila.shift();
+    if (!src) return caixa.replaceChildren(lacuna(dica, arquivo));
+    const img = el("img", {alt, draggable: "false"});
+    img.addEventListener("error", tentar);
+    img.src = caminho(src);
+    caixa.replaceChildren(img);
+  };
+  tentar();
+  return caixa;
+}
+
+const adesivo = (emoji, estilo) => el("div", {class: "adesivo", style: estilo, "aria-hidden": "true"}, el("span", {}, emoji));
+
+// ---------- contato ----------
+function linkContato() {
+  const nome = DADOS.nome.split(" ")[0];
+  let numero = String(DADOS.whatsapp || "").replace(/\D/g, "");
+  if (numero) {
+    if (numero.length <= 11) numero = "55" + numero;
+    const msg = `Oi, ${nome}! Vi seu portfólio e quero conversar sobre vídeos pra minha marca.`;
+    return {href: `https://wa.me/${numero}?text=${encodeURIComponent(msg)}`, icone: ICONE_WHATS, rotulo: "Chamar no WhatsApp", fora: true};
+  }
+  if (!DADOS.email) return null;
+  return {href: `mailto:${DADOS.email}?subject=${encodeURIComponent("Vídeos UGC pra minha marca")}`, icone: ICONE_EMAIL, rotulo: "Mandar um e-mail", fora: false};
+}
+const novaAba = fora => fora ? {target: "_blank", rel: "noopener"} : {};
+function botaoContato() {
+  const c = linkContato();
+  return c && el("a", {class: "botao cheio", href: c.href, ...novaAba(c.fora)}, svg(c.icone), c.rotulo);
+}
+
+// ---------- vídeos ----------
+let videoAutomatico = null, automaticoVisivel = false;
+
+function quadroVideo(v, {dica, nomePadrao, automatico, aoFalhar}) {
+  const titulo = v.titulo || nomePadrao;
+  const caixa = el("div", {});
+  const falhar = texto => {
+    if (automatico) videoAutomatico = null;
+    caixa.replaceChildren(el("div", {class: "quadro"}, lacuna(texto || dica, linkDeRede(v.video) ? "" : v.video, "🎬")));
+    aoFalhar && aoFalhar();
+  };
+  if (!v.video) { falhar(); return caixa; }
+  if (linkDeRede(v.video)) { falhar("Link de rede social não toca aqui: coloque o arquivo .mp4 deste vídeo"); return caixa; }
+
+  const video = el("video", {muted: true, loop: true, playsinline: true, preload: "metadata", poster: v.capa ? caminho(v.capa) : null, tabindex: "-1", "aria-hidden": "true"});
+  video.muted = true;
+  video.addEventListener("error", () => falhar());
+  const botao = el("button", {class: "quadro", type: "button", "aria-label": "Assistir com som: " + titulo, onclick: () => abrirPlayer(v.video, titulo)},
+    video, el("span", {class: "toca", "aria-hidden": "true"}, "▶"));
+
+  if (automatico && !MENOS_MOVIMENTO) {
+    video.autoplay = true;
+    videoAutomatico = video;
+    new IntersectionObserver(([e]) => {
+      automaticoVisivel = e.isIntersecting;
+      if (automaticoVisivel && !$("player").open) video.play().catch(() => {});
+      else video.pause();
+    }, {threshold: .35}).observe(botao);
+  } else if (TEM_MOUSE && !MENOS_MOVIMENTO) {
+    botao.addEventListener("mouseenter", () => video.play().catch(() => {}));
+    botao.addEventListener("mouseleave", () => video.pause());
+  }
+  video.src = caminho(v.video) + "#t=0.1";
+  caixa.append(botao);
+  return caixa;
+}
+
+function abrirPlayer(arquivo, titulo) {
+  const janela = $("player"), video = janela.querySelector("video");
+  document.querySelectorAll(".quadro video").forEach(x => x.pause());
+  janela.setAttribute("aria-label", "Vídeo: " + titulo);
+  video.src = caminho(arquivo);
+  janela.showModal();
+  document.documentElement.style.overflow = "hidden";
+  video.play().catch(() => {});
+  try {
+    if (window.umami) window.umami.track(("video-" + apelido(titulo)).slice(0, 50));
+  } catch (erro) { /* a métrica nunca quebra a página */ }
+}
+function prepararPlayer() {
+  const janela = $("player"), video = janela.querySelector("video");
+  janela.addEventListener("click", e => { if (e.target === janela) janela.close(); });
+  janela.querySelector(".fecha").addEventListener("click", () => janela.close());
+  janela.addEventListener("close", () => {
+    video.pause();
+    video.removeAttribute("src");
+    video.load();
+    document.documentElement.style.overflow = "";
+    if (videoAutomatico && automaticoVisivel) videoAutomatico.play().catch(() => {});
+  });
+}
+
+// ---------- carrossel (setas, arrastar e pontinhos) ----------
+function setas(nome) {
+  return [el("button", {class: "seta", type: "button", "aria-label": "Voltar: " + nome}, "←"),
+          el("button", {class: "seta", type: "button", "aria-label": "Avançar: " + nome}, "→")];
+}
+function ligarCarrossel(trilho, [volta, vai], pontos) {
+  const suave = MENOS_MOVIMENTO ? "instant" : "smooth";
+  const passo = () => trilho.children.length > 1 ? trilho.children[1].offsetLeft - trilho.children[0].offsetLeft : trilho.clientWidth;
+  const andar = lado => trilho.scrollBy({left: lado * passo() * Math.max(1, Math.floor(trilho.clientWidth / passo() + .05)), behavior: suave});
+  volta.addEventListener("click", () => andar(-1));
+  vai.addEventListener("click", () => andar(1));
+
+  const atualizar = () => {
+    volta.disabled = trilho.scrollLeft < 8;
+    vai.disabled = trilho.scrollLeft > trilho.scrollWidth - trilho.clientWidth - 8;
+    if (pontos) {
+      const atual = Math.round(trilho.scrollLeft / passo());
+      [...pontos.children].forEach((p, i) => p.setAttribute("aria-current", i === atual));
+    }
+  };
+  if (pontos) [...trilho.children].forEach((_, i) =>
+    pontos.append(el("button", {type: "button", "aria-label": "Ver depoimento " + (i + 1), onclick: () => trilho.scrollTo({left: i * passo(), behavior: suave})})));
+  trilho.addEventListener("scroll", atualizar, {passive: true});
+  new ResizeObserver(atualizar).observe(trilho);
+
+  // arrastar com o mouse (no celular o deslize já é do próprio navegador)
+  let inicio = null, arrastou = false;
+  trilho.addEventListener("pointerdown", e => {
+    if (e.pointerType !== "mouse" || e.button) return;
+    inicio = {x: e.clientX, rolagem: trilho.scrollLeft};
+    arrastou = false;
+  });
+  addEventListener("pointermove", e => {
+    if (!inicio) return;
+    const d = e.clientX - inicio.x;
+    if (!arrastou && Math.abs(d) < 6) return;
+    arrastou = true;
+    trilho.classList.add("arrastando");
+    trilho.scrollTo({left: inicio.rolagem - d, behavior: "instant"});
+  });
+  const soltar = () => {
+    if (!inicio) return;
+    inicio = null;
+    if (!arrastou) return;
+    trilho.scrollTo({left: Math.round(trilho.scrollLeft / passo()) * passo(), behavior: suave});
+    setTimeout(() => { trilho.classList.remove("arrastando"); arrastou = false; }, 450);
+  };
+  addEventListener("pointerup", soltar);
+  addEventListener("pointercancel", soltar);
+  trilho.addEventListener("dragstart", e => e.preventDefault());
+  trilho.addEventListener("click", e => { if (arrastou) { e.preventDefault(); e.stopPropagation(); } }, true);
+}
+
+// ---------- faixas que rolam ----------
+function trilhoRolando(criarItens, quantidade, segundosPorItem) {
+  const vezes = Math.max(1, Math.ceil(14 / quantidade));
+  const metade = copia => {
+    const grupos = [];
+    for (let i = 0; i < vezes; i++) grupos.push(...criarItens().map(li => {
+      if (copia || i) { li.classList.add("copia"); li.setAttribute("aria-hidden", "true"); }
+      return li;
+    }));
+    return el("ul", copia ? {class: "copia", "aria-hidden": "true"} : {}, grupos);
+  };
+  return el("div", {class: "trilho", style: `--tempo:${Math.round(quantidade * vezes * segundosPorItem)}s`}, metade(false), metade(true));
+}
+function faixaMarcas() {
+  const marcas = DADOS.marcas.length ? DADOS.marcas : [null, null, null, null];
+  return trilhoRolando(() => marcas.map(m => {
+    if (!m) return el("li", {}, lacunaTexto("nome da marca"));
+    const nome = m.nome || m;
+    const li = el("li", {});
+    if (m.logo) {
+      const img = el("img", {alt: nome, draggable: "false"});
+      img.addEventListener("error", () => img.replaceWith(nome));
+      img.src = caminho(m.logo);
+      li.append(img);
+    } else li.append(nome);
+    return li;
+  }), marcas.length, 4.5);
+}
+
+// ---------- seções ----------
+const SECOES = [["sobre", "Sobre mim"], ["destaques", "Destaques"], ["nichos", "Nichos"], ["marcas", "O que as marcas falam"], ["contato", "Contato"]];
+
+function montarMenu() {
+  const links = el("nav", {class: "links", id: "links", "aria-label": "Seções"},
+    SECOES.map(([id, nome]) => el("a", {href: "#" + id}, nome)),
+    el("a", {class: "botao cheio", href: "#contato"}, "Falar comigo"));
+  const abre = el("button", {class: "botao abre-menu", type: "button", "aria-expanded": "false", "aria-controls": "links"}, "Menu");
+  const mudar = aberto => {
+    links.classList.toggle("aberto", aberto);
+    abre.setAttribute("aria-expanded", aberto);
+    abre.textContent = aberto ? "Fechar" : "Menu";
+  };
+  abre.addEventListener("click", () => mudar(!links.classList.contains("aberto")));
+  links.addEventListener("click", e => { if (e.target.closest("a")) mudar(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") mudar(false); });
+  document.addEventListener("click", e => { if (!e.target.closest(".menu")) mudar(false); });
+  $("menu").append(el("a", {class: "logo cursiva", href: "#inicio"}, DADOS.nome), abre, links);
+}
+
+function montarCapa() {
+  const tirinha = [0, 1, 2].map(i => {
+    const caixa = el("div", {class: "repete-" + i});
+    caixa.append(foto([DADOS.fotosTirinha[i], DADOS.fotoCapa], "", "foto " + (i + 1)));
+    // se a foto própria da tirinha carregou, não precisa do recorte diferente
+    caixa.addEventListener("load", e => {
+      if (DADOS.fotosTirinha[i] && e.target.src.endsWith(caminho(DADOS.fotosTirinha[i]))) caixa.className = "";
+    }, true);
+    return caixa;
+  });
+  $("capa").append(
+    el("div", {},
+      el("h1", {class: "nome cursiva", "aria-label": DADOS.nome}, DADOS.nome.split(" ").map(p => el("span", {"aria-hidden": "true"}, p))),
+      el("p", {class: "caixa-alta"}, "UGC creator · Brilho da Rafa Chagas"),
+      el("p", {class: "linha-nichos"}, "UGC creator de " + DADOS.nichosResumo),
+      DADOS.frase ? el("p", {class: "frase"}, DADOS.frase) : lacunaTexto("sua frase: o que você faz pela marca"),
+      el("ul", {class: "provas"}, DADOS.provas.map(p => el("li", {class: p.numero ? "prova" : "prova lacuna"}, el("b", {}, p.numero || "nº?"), el("span", {}, p.texto)))),
+      el("div", {class: "botoes"},
+        el("a", {class: "botao cheio", href: "#destaques"}, "Ver meus melhores vídeos"),
+        el("a", {class: "botao", href: "#contato"}, "Falar comigo"))),
+    el("div", {class: "cena"},
+      el("div", {class: "polaroid-capa"}, foto([DADOS.fotoPolaroid, DADOS.fotoSobre], "", "foto da polaroid")),
+      el("div", {class: "camera"},
+        el("div", {class: "visor"},
+          foto([DADOS.fotoCapa], "Retrato de " + DADOS.nome, "Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível", DADOS.fotoCapa),
+          el("span", {class: "rec", "aria-hidden": "true"}, el("i", {}, "●"), " REC")),
+        el("div", {class: "comandos", "aria-hidden": "true"},
+          el("i", {class: "roda"}), el("i", {class: "cruz"}), el("i", {class: "par"}, el("i"), el("i")))),
+      el("div", {class: "tirinha"}, tirinha),
+      el("div", {class: "selo", role: "img", "aria-label": "Selo Brilho: aluna Rafa Chagas"},
+        svg('<svg viewBox="0 0 142 142" aria-hidden="true"><defs><path id="volta" d="M71 71m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs><text><textPath href="#volta" textLength="322">BRILHO ✦ ALUNA RAFA CHAGAS ✦</textPath></text></svg>'),
+        el("b", {"aria-hidden": "true"}, "✨")),
+      adesivo("⚡", "top:24%;left:-1%"),
+      adesivo("🪩", "top:-2%;left:55%;animation-delay:-2s"),
+      adesivo("🍸", "bottom:0;left:4%;animation-delay:-3s"),
+      adesivo("🎲", "bottom:-1%;left:46%;animation-delay:-1s")));
+}
+
+function montarFormatos() {
+  const itens = [...DADOS.formatos, ...DADOS.nichos.map(n => n.nome)];
+  $("faixa-formatos").append(trilhoRolando(() => itens.map(t => el("li", {}, t)), itens.length, 4));
+}
+
+function montarSobre() {
+  $("sobre-conteudo").append(
+    el("h2", {class: "titulo"}, "Sou creator com um ", el("span", {class: "cursiva olho"}, "olho"), " pra conteúdo e uma ", el("span", {class: "cursiva paixao"}, "paixão"), " por vender"),
+    el("div", {class: "ondulado"},
+      el("div", {class: "celular"},
+        el("div", {class: "aparelho"}, foto([DADOS.fotoSobre], DADOS.nome + " no dia a dia", "Você no dia a dia, em casa ou gravando", DADOS.fotoSobre)),
+        el("span", {class: "etiqueta-eu cursiva"}, "eu mesma"),
+        adesivo("📸", "top:-16px;left:-26px")),
+      el("div", {class: "ficha"},
+        el("div", {}, el("span", {class: "prazer"}, "Prazer!")),
+        el("p", {class: "meu-nome cursiva"}, DADOS.nome),
+        el("div", {class: "quem"}, DADOS.sobreTexto.map(t => t.startsWith("LACUNA:") ? el("p", {}, lacunaTexto(t.slice(7).trim())) : el("p", {}, t))),
+        el("p", {class: "meus-nichos cursiva"}, DADOS.nichos.map(n => n.nome).join(" · ")),
+        el("div", {}, el("span", {class: "caixa-alta rotulo"}, "O que vem junto"), el("ul", {class: "diferenciais"}, DADOS.diferenciais.map(d => el("li", {}, el("span", {}, d))))),
+        el("div", {}, el("span", {class: "formada"}, "✨ Formada no Método Profissão do Futuro · aluna da Rafa Chagas")))));
+}
+
+function montarDestaques() {
+  const etiqueta = (valor, vazio) => el("li", {class: valor ? null : "lacuna"}, valor || vazio);
+  $("destaques-conteudo").append(
+    el("h2", {class: "titulo-cursivo cursiva"}, "meus melhores vídeos"),
+    el("p", {class: "sub"}, (TEM_MOUSE ? "Clique" : "Toque") + " pra assistir com som."),
+    el("div", {class: "cartoes"}, DADOS.destaques.slice(0, 3).map((d, i) =>
+      el("article", {class: "cartao"},
+        adesivo(["⚡", "🍸", "🎲"][i], `animation-delay:-${i * 1.4}s`),
+        d.res && el("p", {class: "resultado"}, d.res),
+        quadroVideo(d, {automatico: i === 0, nomePadrao: "destaque " + (i + 1), dica: "Os melhores na frente, não os mais recentes"}),
+        el("h3", {}, d.titulo || lacunaTexto("título curto")),
+        el("ul", {class: "etiquetas"}, etiqueta(d.nicho, "nicho"), etiqueta(d.formato, "formato"))))));
+}
+
+function montarNichos() {
+  $("nichos-topo").append(
+    el("span", {class: "escolha cursiva"}, "escolha o seu"),
+    el("h2", {class: "titulo"}, "Conteúdo por nichos"),
+    el("nav", {class: "atalhos", "aria-label": "Nichos"}, DADOS.nichos.map(n => el("a", {href: "#nicho-" + apelido(n.nome)}, n.nome))));
+
+  DADOS.nichos.forEach((n, i) => {
+    const quantos = el("span", {class: "quantos cursiva"});
+    const aviso = el("p", {class: "aviso"}, "mínimo 3 vídeos: com menos, tire o nicho");
+    let total = n.videos.length;
+    const contar = () => {
+      quantos.textContent = total === 0 ? "vídeos em breve" : total === 1 ? "1 vídeo" : total + " vídeos";
+      aviso.hidden = total >= 3;
+    };
+    const lista = n.videos.length ? n.videos : [{}];
+    if (!n.videos.length) total = 1;
+    const trilho = el("div", {class: "carrossel videos"}, lista.map((v, j) => el("figure", {class: "polaroid"},
+      quadroVideo(v, {nomePadrao: `${n.nome} ${j + 1}`, dica: "Vídeo vertical deste nicho", aoFalhar: () => { total--; contar(); }}),
+      el("figcaption", {class: "cursiva"}, v.titulo || "vídeo " + (j + 1)))));
+    const botoes = setas(n.nome);
+    $("paginas").append(el("article", {class: "pagina", id: "nicho-" + apelido(n.nome)}, el("div", {class: "miolo"},
+      el("div", {class: "pagina-topo"},
+        el("div", {},
+          el("span", {class: "numero caixa-alta"}, "página " + String(i + 1).padStart(2, "0")),
+          el("h3", {class: "titulo"}, n.nome),
+          quantos),
+        el("div", {class: "setas"}, botoes)),
+      aviso, trilho)));
+    contar();
+    ligarCarrossel(trilho, botoes);
+  });
+}
+
+function montarElogios() {
+  const botoes = setas("depoimentos"), pontos = el("div", {class: "pontos"});
+  const trilho = el("div", {class: "carrossel"}, DADOS.elogios.map(e => {
+    const corpo = e.print ? el("img", {class: "print", src: caminho(e.print), alt: "Print do depoimento de " + (e.marca || "uma marca"), draggable: "false"})
+      : e.texto ? el("blockquote", {}, "“" + e.texto + "”")
+      : el("div", {class: "lacuna vazio"}, el("p", {}, "cole aqui a frase ou o print real da marca"));
+    return el("figure", {class: "elogio"}, corpo, el("figcaption", {},
+      el("div", {class: "marca cursiva"}, e.marca || "nome da marca"),
+      el("span", {class: "detalhe"}, e.detalhe || "contexto: produto, formato e onde o vídeo rodou")));
+  }));
+  $("elogios").append(el("div", {class: "falam-topo"}, el("h2", {class: "titulo"}, "O que as marcas falam"), el("div", {class: "setas"}, botoes)), trilho, pontos);
+  ligarCarrossel(trilho, botoes, pontos);
+  $("lista-marcas").append(el("p", {class: "caixa-alta"}, "Marcas que eu já atendi"), el("div", {style: "overflow:hidden"}, faixaMarcas()));
+}
+
+function montarFormulario() {
+  const destino = String(DADOS.formspree || "").trim();
+  if (!destino) return null;
+  const campo = (name, dica, extra) => el("input", {name, placeholder: dica, "aria-label": dica, required: true, ...extra});
+  const ponto = () => el("span", {class: "ponto"}, ".");
+  const enviar = el("button", {class: "botao cheio", type: "submit"}, "Pedir orçamento");
+  const falhou = el("div", {class: "falhou", role: "alert", hidden: true});
+  const form = el("form", {class: "orcamento"},
+    el("p", {class: "conversa"},
+      "Oi! Eu sou ", campo("nome", "seu nome", {autocomplete: "name"}), " da ", campo("empresa", "sua empresa", {autocomplete: "organization"}),
+      ponto(), " Quero vídeos de ", campo("produto", "qual produto"), " pra ", campo("prazo", "qual prazo"),
+      ponto(), " Me chama no ", campo("whatsapp", "seu WhatsApp", {type: "tel", autocomplete: "tel", inputmode: "tel"}), ponto()),
+    el("div", {class: "gotcha", "aria-hidden": "true"}, el("input", {name: "_gotcha", tabindex: "-1", autocomplete: "off"})),
+    enviar, falhou);
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    enviar.disabled = true;
+    enviar.textContent = "Enviando…";
+    falhou.hidden = true;
+    try {
+      const resposta = await fetch(/^https?:/.test(destino) ? destino : "https://formspree.io/f/" + destino,
+        {method: "POST", headers: {Accept: "application/json"}, body: new FormData(form)});
+      if (!resposta.ok) throw new Error("Formspree respondeu " + resposta.status);
+      const recado = el("div", {class: "orcamento", tabindex: "-1", role: "status"}, el("p", {class: "recado"}, "Recebi! Te chamo em breve."));
+      form.replaceWith(recado);
+      recado.focus({preventScroll: true});
+    } catch (erro) {
+      enviar.disabled = false;
+      enviar.textContent = "Tentar de novo";
+      falhou.replaceChildren(el("p", {}, "Não consegui enviar agora. Me chama direto por aqui:"), botaoContato() || "");
+      falhou.hidden = false;
+    }
+  });
+  return form;
+}
+
+function montarContato() {
+  const insta = String(DADOS.instagram || "").replace(/^@/, "");
+  $("contato-conteudo").append(...[
+    el("h2", {class: "titulo-cursivo cursiva"}, "bora trabalhar juntas?"),
+    el("div", {class: "botoes"}, botaoContato(),
+      insta && el("a", {class: "botao", href: "https://www.instagram.com/" + insta + "/", ...novaAba(true)}, svg(ICONE_INSTA), "Ver meu Instagram")),
+    DADOS.email && DADOS.whatsapp && el("p", {class: "por-email"}, "ou por e-mail: ", el("a", {href: "mailto:" + DADOS.email}, DADOS.email)),
+    montarFormulario(),
+    el("div", {class: "duvidas"}, DADOS.duvidas.map(d => el("article", {class: "duvida"}, el("h3", {}, d.pergunta),
+      d.resposta ? el("p", {}, d.resposta) : lacunaTexto(d.dica || "escreva a resposta")))),
+  ].filter(Boolean));
+
+  $("rodape").append(el("p", {class: "cursiva"}, DADOS.nome), el("p", {}, "UGC creator · aluna da Rafa Chagas"));
+  const c = linkContato();
+  if (c) document.body.append(el("a", {class: "fixo", href: c.href, "aria-label": c.rotulo, ...novaAba(c.fora)}, svg(c.icone)));
+}
+
+// link com ?c=nome-do-nicho abre direto na página do nicho
+function irProNicho() {
+  const pedido = apelido(new URLSearchParams(location.search).get("c") || "");
+  if (!pedido) return;
+  const nomes = DADOS.nichos.map(n => apelido(n.nome));
+  const achado = nomes.find(n => n === pedido) || nomes.find(n => n.startsWith(pedido + "-"));
+  if (!achado) return;
+  let mexeu = false;
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach(t => addEventListener(t, () => mexeu = true, {once: true, passive: true}));
+  const ir = () => { if (!mexeu) $("nicho-" + achado).scrollIntoView({behavior: "instant", block: "start"}); };
+  ir();
+  document.fonts && document.fonts.ready.then(ir);
+  addEventListener("load", ir);
+}
+
+function ligarMetricas() {
+  if (!DADOS.umami) return;
+  const s = document.createElement("script");
+  s.defer = true;
+  s.src = "https://cloud.umami.is/script.js";
+  s.setAttribute("data-website-id", DADOS.umami);
+  document.head.append(s);
+}
+
+function montarPagina() {
+  document.title = DADOS.nome + " · portfólio UGC";
+  prepararPlayer();
+  montarMenu();
+  montarCapa();
+  montarFormatos();
+  montarSobre();
+  $("faixa-marcas").append(el("p", {class: "caixa-alta"}, "Marcas que já confiaram"), faixaMarcas());
+  montarDestaques();
+  montarNichos();
+  montarElogios();
+  montarContato();
+  irProNicho();
+  ligarMetricas();
+}
+
+
+/* ==========================================================
+   ✦✦✦  DADOS: MEXA SÓ DAQUI PRA BAIXO  ✦✦✦
+   - Troque só o que está entre aspas "assim".
+   - Campo vazio "" aparece como lacuna listrada na página.
+   - Não apague vírgulas, chaves { } nem colchetes [ ].
+   ========================================================== */
+const DADOS = {
+
+  // Seu nome (se trocar, troque também no <title> e no og:title, no topo do arquivo)
+  nome: "Rafaela Soares",
+
+  // Seu @ do Instagram
+  instagram: "@rafaelasoarescl",
+
+  // WhatsApp com DDD. Se deixar vazio, os botões viram e-mail
+  whatsapp: "47 99960-3455",
+
+  // Seu e-mail de contato
+  email: "rafaasoares.contato@gmail.com",
+
+  // Endereço do site depois de publicado, só pra você ter anotado.
+  // A prévia do WhatsApp usa o MEU-LINK do topo do arquivo: troque lá também.
+  site: "",
+
+  // Endereço do formulário no Formspree. Ex.: "https://formspree.io/f/abcdwxyz"
+  // Vazio = o formulário não aparece
+  formspree: "",
+
+  // ID do site no Umami (Website ID). Vazio = sem métricas
+  umami: "",
+
+  // Completa a linha "UGC creator de ..." da capa
+  nichosResumo: "casa e decoração, fitness e tech",
+
+  // O que você faz pela marca (se trocar, troque também no og:description, no topo)
+  frase: "Eu sei comunicar o que a sua marca quer dizer e transformo isso em vídeos com uma edição e comunicação criativa que prende a atenção e converte.",
+
+  // Os 3 números da capa. Só números reais!
+  provas: [
+    { numero: "",       texto: "vídeos gravados" },    // FALTA: ex. "80+"
+    { numero: "",       texto: "marcas atendidas" },   // FALTA: ex. "12"
+    { numero: "7 dias", texto: "prazo de entrega" },
+  ],
+
+  // Foto principal (na tela da câmera) e foto do dia a dia (no celular)
+  fotoCapa:  "midia/capa.jpg",
+  fotoSobre: "midia/sobre.jpg",
+
+  // OPCIONAIS: fotos da tirinha e da polaroid da capa.
+  // Sem esses arquivos, a página repete a foto da capa e a do dia a dia
+  fotosTirinha: ["midia/tirinha-1.jpg", "midia/tirinha-2.jpg", "midia/tirinha-3.jpg"],
+  fotoPolaroid: "midia/polaroid.jpg",
+
+  // Texto do Sobre mim: um parágrafo por linha.
+  // Linha que começa com LACUNA: aparece listrada. Troque pelo seu texto, sem a palavra LACUNA:
+  sobreTexto: [
+    "Eu sou a Rafaela, UGC creator, e moro em Itajaí. Crio vídeos de casa e decoração, fitness e tech.",
+    "LACUNA: conte sua rotina em uma ou duas frases (sua casa, seu treino, os aparelhos que você usa)",
+    "LACUNA: diga por que as marcas desses nichos combinam com você",
+  ],
+
+  // Seus três diferenciais
+  diferenciais: [
+    "Estudo a dor do cliente da marca antes de criar",
+    "Roteiro meu, aprovado pela marca antes de gravar",
+    "Edição pronta pra anúncio, com gancho forte e som tratado",
+  ],
+
+  // Formatos que passam na faixa azul (os nichos entram sozinhos)
+  formatos: ["UGC pra ADS", "Unboxing", "Review", "Tutorial", "Nativo"],
+
+  // Seus 3 MELHORES vídeos. O primeiro é o mais forte: fica no centro e maior
+  // titulo: curto | nicho | formato: ADS, review, unboxing, tutorial ou nativo
+  // video: caminho do .mp4 | capa: imagem de espera (opcional) | res: resultado real, ex. "116 vendas" (vazio = sem selo)
+  destaques: [
+    { titulo: "", nicho: "", formato: "", video: "midia/destaques/1.mp4", capa: "", res: "" },
+    { titulo: "", nicho: "", formato: "", video: "midia/destaques/2.mp4", capa: "", res: "" },
+    { titulo: "", nicho: "", formato: "", video: "midia/destaques/3.mp4", capa: "", res: "" },
+  ],
+
+  // Um bloco por nicho, mínimo 3 vídeos em cada (ideal 4 ou mais).
+  // Pra somar vídeos, copie uma linha { titulo..., video... } e mude o número.
+  // Links pra mandar nas plataformas: ?c=casa-e-decoracao   ?c=fitness   ?c=tech
+  nichos: [
+    {
+      nome: "Casa e decoração",
+      videos: [
+        { titulo: "", video: "midia/nichos/casa-e-decoracao/1.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/casa-e-decoracao/2.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/casa-e-decoracao/3.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/casa-e-decoracao/4.mp4", capa: "" },
+      ],
+    },
+    {
+      nome: "Fitness",
+      videos: [
+        { titulo: "", video: "midia/nichos/fitness/1.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/fitness/2.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/fitness/3.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/fitness/4.mp4", capa: "" },
+      ],
+    },
+    {
+      nome: "Tech",
+      videos: [
+        { titulo: "", video: "midia/nichos/tech/1.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/tech/2.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/tech/3.mp4", capa: "" },
+        { titulo: "", video: "midia/nichos/tech/4.mp4", capa: "" },
+      ],
+    },
+  ],
+
+  // Depoimentos REAIS de marcas. Pra usar um print, ponha o caminho dele em print (ex. "midia/print-1.jpg")
+  // detalhe: o contexto, ex. "3 vídeos de review pra anúncio"
+  elogios: [
+    { texto: "", marca: "", detalhe: "", print: "" },
+    { texto: "", marca: "", detalhe: "", print: "" },
+    { texto: "", marca: "", detalhe: "", print: "" },
+  ],
+
+  // Marcas que você já atendeu. Só o nome:  "Marca A", "Marca B"
+  // ou com logo:  { nome: "Marca A", logo: "midia/logos/marca-a.png" }
+  marcas: [],
+
+  // As quatro dúvidas. A dica só aparece enquanto a resposta estiver vazia
+  duvidas: [
+    { pergunta: "Onde posso usar o conteúdo?", resposta: "", dica: "ex.: redes da marca, site, anúncios" },
+    { pergunta: "Por quanto tempo?",           resposta: "", dica: "quanto tempo a marca pode usar o vídeo" },
+    { pergunta: "Tem exclusividade?",          resposta: "", dica: "se você faz e como combina" },
+    { pergunta: "Qual o prazo?",               resposta: "Entrega em 7 dias.", dica: "" },
+  ],
+};
+
+montarPagina();
+</script>
+</body>
+</html>
