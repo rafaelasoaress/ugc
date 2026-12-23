@@ -633,8 +633,11 @@ function abrirPlayer(arquivo, titulo, nomeMetrica) {
   janela.showModal();
   document.documentElement.style.overflow = "hidden";
   video.play().catch(() => {});
+  registrar("video-" + apelido(nomeMetrica));
+}
+function registrar(evento) {
   try {
-    if (window.umami) window.umami.track(("video-" + apelido(nomeMetrica)).slice(0, 50));
+    if (window.umami) window.umami.track(evento.slice(0, 50));
   } catch (erro) { /* a métrica nunca quebra a página */ }
 }
 function prepararPlayer() {
@@ -958,6 +961,7 @@ function montarInsights() {
     video.muted = true;
     const post = el("a", {class: "quadro post", href: c.link || linkInsta(), target: "_blank", rel: "noopener"},
       video, el("span", {class: "no-insta"}, {pt: "Ver no Instagram ↗", en: "Watch on Instagram ↗"}), c.comentario && comentario(c.comentario, "post-c"));
+    post.addEventListener("click", () => registrar("instagram-" + apelido(c.titulo.pt ?? c.titulo)));
     if (TEM_MOUSE && !MENOS_MOVIMENTO) {
       post.addEventListener("mouseenter", () => video.play().catch(() => {}));
       post.addEventListener("mouseleave", () => video.pause());
@@ -1013,7 +1017,7 @@ function irAte(id) {
 }
 
 function ligarMetricas() {
-  if (!DADOS.umami) return;
+  if (!DADOS.umami || location.protocol === "file:") return;   // aberto no computador (duplo clique) não conta visita
   const s = document.createElement("script");
   s.defer = true;
   s.src = "https://cloud.umami.is/script.js";
@@ -1070,7 +1074,7 @@ const DADOS = {
   formspree: "",
 
   // ID do site no Umami (Website ID). Vazio = sem métricas de acesso
-  umami: "",
+  umami: "cb3f454c-a8e3-41a7-9afe-64b5e680df69",
 
   // CAPA
   nichosResumo: { pt: "tech e educação, casa e decoração, saúde e bem-estar", en: "tech & education, home & decor, health & wellness" },
