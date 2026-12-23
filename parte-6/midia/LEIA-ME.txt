@@ -1,0 +1,13 @@
+ONDE FICA CADA ARQUIVO
+
+capa.jpg       foto da capa
+sobre.jpg      foto do "Prazer em te conhecer"
+servicos.jpg   foto do "Como criar para a sua marca"
+fotos/         1.jpg até 5.jpg, do "Conteúdo além do vídeo"
+comentarios/   as fotos de perfil dos comentários que flutuam na capa e nos vídeos dos Insights
+nichos/        os vídeos, uma pasta por nicho (os 3 destaques usam estes mesmos arquivos)
+insights/      foto-1.jpg até foto-4.jpg (topo) e os 4 vídeos que mais performaram, cada um com a sua capa .jpg
+
+Pra somar um vídeo: salve na pasta do nicho e copie uma linha da lista dele, no objeto DADOS do index.html.
+VÍDEOS: verticais (9:16), .mp4 em H.264, 720p, até uns 15 MB cada. Nunca acima de 100 MB.
+Os textos, números e mensagens também ficam no objeto DADOS, no fim do index.html.

@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafaela Soares · portfólio UGC</title>
+<meta name="description" content="Rafaela Soares, UGC creator de tech e educação, casa e decoração, saúde e bem-estar. Vídeos criativos que prendem a atenção e convertem.">
+
+<!-- PRÉVIA DO LINK NO WHATSAPP
+     Se um dia o endereço do site mudar, troque nas linhas og:url e og:image aqui embaixo. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rafaela Soares">
+<meta property="og:description" content="Eu sei comunicar o que a sua marca quer dizer e transformo isso em vídeos com uma edição e comunicação criativa que prende a atenção e converte.">
+<meta property="og:url" content="https://rafaelasoaress.github.io/ugc/">
+<meta property="og:image" content="https://rafaelasoaress.github.io/ugc/midia/capa.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap">
+
+<style>
+:root{
+  --rosa:#ecc4d6; --magenta:#a30e59; --creme:#fffae7; --verde:#1c2824;
+  --creme2:#fbefe4;            /* creme com um toque do rosa */
+  --linha:rgba(28,40,36,.16);
+  --fonte:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;
+  --margem:32px; --raio:28px;
+  --sombra:0 14px 34px rgba(28,40,36,.14);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--verde);font:500 16px/1.5 var(--fonte);overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--magenta);outline-offset:3px}
+[hidden]{display:none!important}
+.miolo{width:100%;max-width:1160px;margin:0 auto;padding-inline:var(--margem)}
+section{padding-block:56px}
+.titulo{font-weight:800;font-stretch:84%;font-size:clamp(32px,4.2vw,46px);line-height:1;letter-spacing:-.025em;text-wrap:balance}
+.centro{text-align:center}
+.pilula{display:inline-block;background:var(--rosa);color:var(--magenta);border-radius:99px;padding:5px 13px;font-size:13px;font-weight:700;line-height:1.3}
+.centro .pilula,.pilula+.titulo{margin-bottom:0}
+.pilula+.titulo{margin-top:14px}
+.apoio{margin-top:12px;max-width:54ch}
+.centro .apoio{margin-inline:auto}
+.realce{background:var(--rosa);color:var(--magenta);padding:0 .14em .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 22px;border:1.5px solid var(--verde);border-radius:99px;
+  background:transparent;color:var(--verde);font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;text-align:center;transition:transform .15s,background .15s,color .15s}
+.botao svg{width:19px;height:19px;flex:none}
+.botao:hover{transform:translateY(-2px);background:var(--rosa)}
+.botao.cheio{background:var(--magenta);border-color:var(--magenta);color:var(--creme)}
+.botao.escuro{background:var(--verde);color:var(--creme)}
+.botao.cheio:hover{background:var(--verde);border-color:var(--verde)}
+.botao.escuro:hover{background:var(--magenta);border-color:var(--magenta)}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+
+/* lacunas: espaço listrado esperando conteúdo */
+.lacuna{background:repeating-linear-gradient(135deg,var(--creme) 0 10px,#f6dfe3 10px 20px);color:var(--verde)}
+.lacuna-midia{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:10px;text-align:center;font-size:12.5px;line-height:1.35}
+.lacuna-midia .icone{font-size:23px;line-height:1}
+.lacuna-midia p{background:var(--creme);padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+.lacuna-midia .arquivo{font-size:12px;font-weight:700}
+.lacuna-texto{display:inline-block;padding:7px 11px;border:1.5px dashed var(--magenta);border-radius:10px;font-size:13.5px;font-weight:500;line-height:1.4;letter-spacing:0;font-stretch:100%}
+
+/* topo */
+.menu{position:sticky;top:0;z-index:50;background:rgba(255,250,231,.96);border-bottom:1px solid var(--linha)}
+.menu .miolo{display:flex;align-items:center;gap:18px;min-height:70px}
+.logo{font-weight:800;font-stretch:84%;font-size:22px;letter-spacing:-.02em;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo span{color:var(--magenta)}
+.links{display:flex;gap:22px}
+.links a{font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent}
+.links a:hover,.links a.destaque{border-color:var(--magenta)}
+.idioma{display:flex;border:1px solid var(--linha);border-radius:99px;padding:3px;background:#fff}
+.idioma button{border:0;background:none;border-radius:99px;min-width:38px;height:34px;padding:0 9px;font-size:13px;font-weight:700}
+.idioma button[aria-pressed=true]{background:var(--verde);color:var(--creme)}
+.menu .botao{min-height:42px;padding:8px 18px;white-space:nowrap}
+.abre-menu{display:none!important}
+body:not(.vista-insights) .so-insights,body.vista-insights .so-portfolio{display:none!important}
+
+/* capa */
+.capa{padding-block:26px 0}
+.capa .painel{background:var(--creme2);border-radius:36px 36px 0 0;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:30px;padding:0 0 0 54px;min-height:560px}
+.capa .texto{padding-block:54px;align-self:center}
+.capa h1{font-weight:800;font-stretch:86%;font-size:clamp(66px,8.8vw,120px);line-height:.9;letter-spacing:-.022em;margin:18px 0 22px;text-wrap:balance}
+.capa .frase{max-width:46ch;margin-bottom:28px}
+.cena{position:relative;min-height:480px}
+.foto-grande{position:absolute;inset:34px 74px 0 60px;border-radius:26px 26px 0 0;overflow:hidden;background:var(--rosa)}
+.foto-grande img{object-position:66% 50%}
+.comentario{position:absolute;z-index:3;margin:0;background:#fff;border-radius:18px;box-shadow:var(--sombra);display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;padding:12px 14px;font-size:13px;line-height:1.38;animation:flutua 4.2s ease-in-out infinite alternate}
+.comentario img{width:36px;height:36px;border-radius:50%}
+.comentario figcaption{align-self:center;font-weight:800;display:flex;align-items:center;gap:5px}
+.comentario blockquote{margin:0}
+.selo-azul{width:14px;height:14px;border-radius:50%;background:#0b84e8;color:#fff;font:800 9px/14px sans-serif;text-align:center}
+.comentario.c1{top:58px;right:14px;width:172px}
+.comentario.c2>div{display:contents} .comentario.c2 blockquote{grid-column:1/-1}
+.comentario.c2{gap:6px 9px;bottom:34px;left:-44px;width:280px;animation-delay:-2.4s;animation-duration:5s}
+@keyframes flutua{from{transform:translateY(-9px)}to{transform:translateY(9px)}}
+
+/* faixa dos diferenciais */
+.faixa{overflow:hidden;background:var(--verde);color:var(--creme)}
+.trilho{display:flex;width:max-content;animation:rola var(--tempo,40s) linear infinite}
+.trilho.volta{animation-direction:reverse}
+.trilho ul{display:flex;flex:none}
+.faixa li{display:flex;align-items:center;white-space:nowrap;font-weight:700;font-size:15px;letter-spacing:.07em;text-transform:uppercase;padding-block:17px}
+.faixa li::after{content:"✦";color:var(--rosa);margin-inline:30px;font-size:18px}
+.trilho:hover{animation-play-state:paused}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* sobre */
+.sobre{padding-top:84px}
+.sobre .cartao{background:var(--creme2);border-radius:var(--raio);display:grid;grid-template-columns:330px minmax(0,1fr);gap:58px;align-items:center;padding:38px 54px;max-width:1010px;margin-inline:auto}
+.foto-fita{position:relative;margin-top:-68px;transform:rotate(-3deg)}
+.foto-fita>div:first-child{aspect-ratio:.76;border-radius:24px;overflow:hidden;box-shadow:var(--sombra)}
+.foto-fita::before{content:"";position:absolute;z-index:2;top:-14px;left:50%;width:104px;height:30px;margin-left:-52px;background:rgba(236,196,214,.9);transform:rotate(-4deg)}
+.foto-fita .pilula{position:absolute;z-index:2;left:-16px;bottom:26px;background:var(--magenta);color:var(--creme)}
+.quem{display:grid;gap:10px;margin:16px 0 20px;justify-items:start}
+.diferenciais{counter-reset:d;display:grid;gap:14px;margin-top:22px;padding-top:22px;border-top:1px solid var(--linha)}
+.diferenciais li{counter-increment:d;display:grid;grid-template-columns:36px 1fr}
+.diferenciais li::before{content:counter(d);font-weight:800;font-stretch:84%;font-size:28px;line-height:1;color:var(--magenta)}
+.diferenciais b{font-size:17px;font-weight:800}
+
+/* setas e quadros de vídeo */
+.setas{display:flex;gap:9px}
+.seta{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--verde);background:#fff;padding:0;font-size:19px;line-height:1;transition:background .15s,color .15s}
+.seta:not(:disabled):hover{background:var(--magenta);border-color:var(--magenta);color:var(--creme)}
+.seta:disabled{opacity:.35;cursor:default}
+.quadro{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:0;border-radius:22px;background:var(--verde);overflow:hidden;color:var(--creme);text-align:left}
+.quadro video{pointer-events:none}
+.quadro .toca{position:absolute;left:14px;bottom:14px;width:42px;height:42px;border-radius:50%;background:var(--creme);color:var(--magenta);display:grid;place-items:center;font-size:14px;line-height:1;padding-left:3px}
+
+/* principais vídeos: um em cima do outro */
+.principais .miolo{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:20px 70px;align-items:start}
+.principais header{grid-column:1/-1;margin-bottom:14px}
+.pilha-topo{display:flex;align-items:center;justify-content:space-between;width:274px;margin:0 auto 18px}
+.contador{font-weight:700;letter-spacing:.1em;font-size:14px}
+.pilha{position:relative;width:274px;aspect-ratio:9/16;margin:0 auto;touch-action:pan-y}
+.carta{position:absolute;inset:0;transition:transform .5s cubic-bezier(.3,.8,.3,1),filter .5s,opacity .5s}
+.carta .quadro{box-shadow:var(--sombra)}
+.carta.p0{z-index:3}
+.carta.p1{z-index:2;transform:translateX(60px) rotate(7deg) scale(.92);filter:grayscale(1);opacity:.62;cursor:pointer}
+.carta.p2{z-index:1;transform:translateX(-60px) rotate(-7deg) scale(.92);filter:grayscale(1);opacity:.62;cursor:pointer}
+.caso{padding-top:26px;display:grid;gap:18px;justify-items:start;animation:entra .4s ease-out}
+@keyframes entra{from{opacity:0;transform:translateY(12px)}}
+.caso h3{font-weight:800;font-stretch:84%;font-size:34px;line-height:1.04;letter-spacing:-.02em;color:var(--magenta)}
+.pensei{width:100%}
+.pensei h4{margin:0 0 8px;font-size:17px;font-weight:800}
+.pensei ol{counter-reset:p;display:grid;gap:7px}
+.pensei li{counter-increment:p;display:grid;grid-template-columns:28px 1fr}
+.pensei li::before{content:counter(p)".";font-weight:800;color:var(--magenta)}
+
+/* nichos */
+.abas{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:24px 0 30px}
+.aba{border:1px solid var(--linha);background:#fff;border-radius:99px;min-height:44px;padding:8px 20px;font-weight:700;font-size:15px}
+.aba:hover{border-color:var(--magenta)}
+.aba[aria-selected=true]{background:var(--verde);border-color:var(--verde);color:var(--creme)}
+.nicho{background:var(--creme2);border-radius:var(--raio);padding:28px 30px 22px}
+.nicho-topo{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.nicho-topo h3{font-weight:800;font-stretch:84%;font-size:30px;line-height:1.1;letter-spacing:-.02em}
+.nicho-topo .quantos{color:var(--magenta);font-weight:700;margin-right:auto}
+.aviso{font-size:13.5px}
+.carrossel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel.arrastando{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.videos{--vao:18px;--ver:4;gap:var(--vao);padding-block:14px 12px}
+.item{position:relative;flex:0 0 calc((100% - var(--vao)*(var(--ver) - 1))/var(--ver));scroll-snap-align:start;min-width:0}
+.item .legenda{display:block;margin-top:9px;font-size:14.5px;font-weight:700;line-height:1.25}
+.item .marca{position:absolute;z-index:2;top:12px;left:12px;background:var(--creme);color:var(--magenta);border-radius:99px;padding:4px 11px;font-size:12px;font-weight:700}
+
+/* fotos */
+.mural{background:var(--verde);border-radius:var(--raio);padding:20px;margin-top:28px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.mural li{aspect-ratio:.74;border-radius:16px;overflow:hidden}
+
+/* serviços */
+.servicos .miolo.duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:54px;align-items:center}
+.vitrine{position:relative;align-self:stretch;min-height:500px;display:grid;place-items:end center;overflow:hidden;border-radius:var(--raio)}
+.vitrine .fundo{position:absolute;inset:0;overflow:hidden;font-weight:800;font-stretch:84%;font-size:86px;line-height:.98;letter-spacing:-.02em;color:var(--rosa);opacity:.55;white-space:nowrap;text-transform:uppercase}
+.vitrine .fundo span{display:block}
+.vitrine .fundo span:nth-child(even){margin-left:-70px}
+.vitrine .foto{position:relative;width:72%;aspect-ratio:.76;border-radius:24px 24px 0 0;overflow:hidden}
+.lista-servicos{display:grid;gap:12px;margin-top:24px}
+.lista-servicos li{position:relative;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:15px 20px 16px 62px}
+.lista-servicos b{display:block;font-size:17px;font-weight:800;line-height:1.25}
+.lista-servicos i{position:absolute;left:20px;top:15px;font-style:normal;font-weight:800;font-size:17px;line-height:1.25;color:var(--magenta)}
+.lista-servicos p{font-size:14.5px;margin-top:3px}
+.formatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:62px}
+.formato{border-radius:24px;padding:26px 24px;background:var(--creme2);display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.formato:nth-child(1){background:var(--rosa)}
+.formato:nth-child(2){background:var(--verde);color:var(--creme)}
+.formato h3{font-weight:800;font-stretch:84%;font-size:26px;line-height:1.05}
+.formato p{font-size:15px;margin-bottom:8px}
+.formato .botao{margin-top:auto}
+.formato:nth-child(2) .botao{background:var(--creme);border-color:var(--creme);color:var(--verde)}
+.formato:nth-child(2) .botao:hover{background:var(--rosa);border-color:var(--rosa)}
+
+/* contato */
+.contato .cartao{background:var(--rosa);border-radius:36px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:46px;padding:36px 48px 36px 36px;align-items:center}
+.formulario{background:var(--creme);border-radius:26px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.formulario>*{grid-column:1/-1}
+.formulario .meia{grid-column:auto}
+.campo{display:grid;gap:6px;font-size:14px;font-weight:700;min-width:0}
+.campo input,.campo textarea{width:100%;min-height:48px;border:1px solid rgba(28,40,36,.45);border-radius:14px;background:#fff;padding:11px 15px;font-size:16px;font-weight:500}
+.campo textarea{min-height:112px;resize:vertical}
+.campo ::placeholder{color:#66706c;opacity:1}
+.formulario .botao{width:100%;min-height:54px;font-size:16px}
+.gotcha{display:none}
+.retorno{font-size:15px;display:grid;gap:12px;justify-items:start}
+.deu-certo{font-weight:800;font-size:25px;line-height:1.2}
+.contato .lado .titulo{font-size:clamp(40px,5vw,62px);line-height:.92}
+.canais{display:grid;gap:6px;margin-top:20px;justify-items:start}
+.canais a{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.canais a:hover{text-decoration:underline;text-underline-offset:4px}
+.canais svg{width:23px;height:23px;flex:none;color:var(--magenta)}
+.rodape{background:var(--verde);color:var(--creme);padding:40px var(--margem) 104px;text-align:center}
+.rodape b{display:block;font-weight:800;font-stretch:84%;font-size:30px;line-height:1.1;margin-bottom:6px}
+
+/* botões fixos */
+.fixos{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;gap:9px;align-items:center}
+.fixos .botao{min-height:50px;box-shadow:var(--sombra);border-color:var(--creme)}
+.fixos .whats{width:50px;padding:0}
+.fixos .whats svg{width:26px;height:26px}
+
+/* janelas */
+dialog{border:0;padding:0;margin:auto;color:inherit}
+dialog::backdrop{background:rgba(28,40,36,.74)}
+.player{background:transparent;max-width:none;max-height:none;overflow:visible}
+.player video{width:min(92vw,calc(86dvh*9/16));height:auto;aspect-ratio:9/16;object-fit:contain;background:#000;border-radius:18px}
+.fecha{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;font-size:19px;line-height:1}
+.fecha:hover{background:var(--rosa)}
+.player .fecha{top:-16px;right:-14px;background:var(--rosa);color:var(--magenta)}
+.convite{width:min(430px,calc(100vw - 28px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--creme);border-radius:30px;padding:34px 30px 30px}
+.convite h2{font-weight:800;font-stretch:84%;font-size:29px;line-height:1.06;letter-spacing:-.02em;padding-right:34px;outline:0}
+.convite .apoio{margin:12px 0 20px}
+.convite .formulario{padding:0;background:none;border-radius:0}
+
+/* insights */
+.in-capa .miolo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:46px;align-items:center}
+.in-capa h1{font-weight:800;font-stretch:84%;font-size:clamp(40px,5.2vw,64px);line-height:1.13;letter-spacing:-.035em;margin:16px 0 18px}
+.leque{display:flex;justify-content:center;padding-block:20px 12px}
+.leque li{position:relative;width:27%;aspect-ratio:.64;border:5px solid #fff;border-radius:18px;overflow:hidden;box-shadow:var(--sombra);margin-inline:-1.2%}
+.leque li:nth-child(1){transform:rotate(-7deg)} .leque li:nth-child(2){transform:translateY(-12px) rotate(-1deg)}
+.leque li:nth-child(3){transform:translateY(-4px) rotate(3deg)} .leque li:nth-child(4){transform:translateY(-16px) rotate(8deg)}
+.in-tops .setas{justify-content:flex-end;margin-top:-56px}
+.in-capa .botoes{margin-top:26px}
+.sobre-insta{background:var(--creme2);border:1px solid var(--linha);border-radius:32px;padding:42px 46px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px 60px}
+.sobre-insta .titulo{margin:14px 0 14px}
+.sobre-insta ul{display:grid;gap:18px;align-content:center}
+.sobre-insta li{display:grid;grid-template-columns:26px 1fr}
+.sobre-insta li::before{content:"✦";color:var(--magenta)}
+.sobre-insta b{font-size:17px;font-weight:800}
+.post{text-decoration:none;color:inherit}
+.no-insta{position:absolute;z-index:2;top:12px;right:12px;background:var(--creme);color:var(--magenta);border-radius:99px;padding:5px 12px;font-size:12px;font-weight:700}
+.comentario.post-c{left:12px;right:12px;bottom:22px;text-align:left;color:var(--verde)}
+.item:nth-child(even) .post-c{animation-delay:-2.4s;animation-duration:5s}
+.in-tops .setas:not(:has(.seta:enabled)){display:none}
+.in-tops header{margin-bottom:22px}
+.in-fim{padding-bottom:80px}
+.in-fim>.miolo>div{background:var(--rosa);border-radius:36px;padding:52px 40px;text-align:center}
+.in-fim .botoes{justify-content:center;margin-top:24px}
+
+/* ao passar o mouse: cresce de leve, com uma luz atrás (só onde existe mouse) */
+@media (hover:hover){
+  .lista-servicos li,.formato,.sobre-insta{transition:scale .35s ease,box-shadow .35s ease,border-color .35s ease}
+  .lista-servicos li:hover{scale:1.025;z-index:1;border-color:var(--rosa);box-shadow:0 0 34px 4px rgba(236,196,214,.85)}
+  .formato{position:relative}
+  .sobre-insta:hover{scale:1.015;border-color:var(--rosa);box-shadow:0 0 40px 6px rgba(236,196,214,.85)}
+  .formato:hover{scale:1.03;z-index:1;box-shadow:0 0 38px 4px rgba(236,196,214,.8)}
+  .leque li{transition:scale .4s cubic-bezier(.22,.7,.3,1),box-shadow .4s ease}
+  .leque li:hover{scale:1.16;z-index:5;box-shadow:0 22px 50px rgba(28,40,36,.32)}
+}
+
+/* fade-in ao rolar (usa translate, pra não brigar com o transform das fotos tortas) */
+.surge{opacity:0}
+.surge.visto{animation:surge .85s cubic-bezier(.22,.7,.3,1) var(--espera,0s) both}
+@keyframes surge{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
+
+@media (max-width:1080px){
+  .abre-menu{display:inline-flex!important}
+  .menu .falar{display:none}
+  .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--creme);border-bottom:1px solid var(--linha);padding:6px var(--margem) 20px;box-shadow:var(--sombra)}
+  .links.aberto{display:flex}
+  .links a{font-size:20px;padding:12px 0;border-bottom:1px solid var(--linha)}
+  .capa .painel{padding-left:38px}
+}
+@media (max-width:860px){
+  .mural{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:16px;padding:16px}
+  .mural::-webkit-scrollbar{display:none}
+  .mural li{flex:0 0 min(62%,240px);scroll-snap-align:start}
+  .videos{--ver:2}
+  .capa .painel{grid-template-columns:minmax(0,1fr);padding:0 30px;gap:0;border-radius:32px 32px 0 0}
+  .capa .texto{padding-block:38px 14px}
+  .cena{min-height:520px;width:100%;max-width:460px;margin-inline:auto}
+  .sobre .cartao,.principais .miolo,.servicos .miolo.duas,.contato .cartao,.in-capa .miolo,.sobre-insta{grid-template-columns:minmax(0,1fr)}
+  .sobre .cartao{gap:32px;padding:30px}
+  .foto-fita{width:min(290px,84%);margin-inline:auto}
+  .formatos{grid-template-columns:minmax(0,1fr);margin-top:44px}
+  .contato .cartao{padding:26px;gap:30px}
+  .contato .lado{order:-1}
+  .vitrine{min-height:440px}
+}
+@media (max-width:520px){
+  :root{--margem:16px;--raio:24px}
+  section{padding-block:42px}
+  .menu .miolo{gap:9px;min-height:62px}
+  .logo{font-size:19px}
+  .menu .abre-menu{padding:8px 14px}
+  .idioma button{min-width:34px;padding:0 7px}
+  .capa{padding-top:12px}
+  .capa .miolo{padding-inline:8px}
+  .capa .painel{padding:0 18px}
+  .capa h1{font-size:clamp(58px,20vw,88px)}
+  .capa .botao,.contato .lado .botao,.in-capa .botao,.in-fim .botao{width:100%}
+  .cena{min-height:430px}
+  .foto-grande{inset:22px 44px 0 34px}
+  .comentario{font-size:12.5px;line-height:1.34;padding:10px 12px}
+  .comentario.c1{right:0;top:36px;width:160px} .comentario.c2{left:-8px;bottom:18px;width:262px} .comentario.c2 img{width:28px;height:28px}
+  .faixa li{font-size:14px;padding-block:14px}
+  .faixa li::after{margin-inline:20px}
+  .sobre{padding-top:78px}
+  .sobre .cartao{padding:26px 20px}
+  .pilha,.pilha-topo{width:236px}
+  .carta.p1{transform:translateX(40px) rotate(6deg) scale(.92)}
+  .carta.p2{transform:translateX(-40px) rotate(-6deg) scale(.92)}
+  .caso h3{font-size:29px}
+  .abas{gap:7px;margin:20px 0}
+  .aba{padding:8px 15px}
+  .nicho{padding:20px 0 14px 16px}
+  .nicho-topo{padding-right:16px}
+  .nicho-topo h3{font-size:25px}
+  .aviso{padding-right:16px}
+  .videos{--ver:1;--vao:12px}
+  .item{flex-basis:74%}
+  .vitrine{min-height:380px}
+  .vitrine .fundo{font-size:64px}
+  .contato .miolo{padding-inline:8px}
+  .contato .cartao{padding:26px 14px 14px;border-radius:30px}
+  .contato .lado{padding-inline:8px}
+  .formulario{padding:20px 16px}
+  .formulario .meia{grid-column:1/-1}
+  .convite{padding:28px 20px 22px}
+  .convite h2{font-size:26px}
+  .fixos .botao{font-size:14px;padding-inline:16px}
+  .in-tops .setas{display:none}
+  .sobre-insta{padding:28px 22px;border-radius:28px}
+  .in-fim>.miolo>div{padding:36px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .surge{opacity:1}
+  .faixa .trilho{width:auto}
+  .faixa .trilho ul{flex-wrap:wrap;justify-content:center;flex:1}
+  .trilho .copia{display:none!important}
+}
+@media print{
+  @page{margin:10mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .menu,.fixos,.in-capa .botoes,.setas,.toca{display:none!important}
+  section{padding-block:18px}
+  .rodape{padding-block:18px}
+  .item,.sobre-insta,.in-fim>.miolo>div{break-inside:avoid}
+  .surge{opacity:1!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="menu"><div class="miolo" id="menu"></div></header>
+
+<!-- PORTFÓLIO -->
+<main class="so-portfolio">
+  <section class="capa" id="inicio"><div class="miolo" id="capa"></div></section>
+  <div class="faixa" id="faixa"></div>
+  <section class="sobre" id="sobre"><div class="miolo" id="sobre-conteudo"></div></section>
+  <section class="principais" id="videos"><div class="miolo" id="principais"></div></section>
+  <section id="nichos"><div class="miolo" id="nichos-conteudo"></div></section>
+  <section id="fotos"><div class="miolo" id="fotos-conteudo"></div></section>
+  <section class="servicos" id="servicos"><div class="miolo duas" id="servicos-conteudo"></div><div class="miolo" id="formatos"></div></section>
+  <section class="contato" id="contato"><div class="miolo" id="contato-conteudo"></div></section>
+</main>
+
+<!-- INSIGHTS: abre pelo menu ou pelo link com #insights no fim -->
+<main class="so-insights" id="insights"></main>
+
+<footer class="rodape" id="rodape"></footer>
+<div class="fixos" id="fixos"></div>
+
+<dialog class="player" id="player">
+  <button class="fecha" type="button" id="fecha-player">✕</button>
+  <video controls playsinline></video>
+</dialog>
+<dialog class="convite" id="convite" aria-labelledby="convite-titulo"></dialog>
+
+<noscript><p style="padding:24px;text-align:center">Ative o JavaScript do navegador pra ver o portfólio.</p></noscript>
+
+<script>
+/* ==========================================================
+   MOTOR DA PÁGINA. Não precisa mexer aqui.
+   Seus dados ficam no objeto DADOS, no FIM deste arquivo.
+   ========================================================== */
+const MENOS_MOVIMENTO = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const TEM_MOUSE = matchMedia("(hover: hover) and (pointer: fine)").matches;
+const $ = id => document.getElementById(id);
+
+// ---------- português e inglês ----------
+// Todo texto pode ser "assim" (igual nos dois) ou { pt: "assim", en: "like this" }
+const guarda = {
+  ler: (onde, k) => { try { return window[onde].getItem(k); } catch { return null; } },
+  por: (onde, k, v) => { try { window[onde].setItem(k, v); } catch { /* sem memória, sem problema */ } },
+};
+let idioma = new URLSearchParams(location.search).get("lang") || guarda.ler("localStorage", "idioma") || "pt";
+if (idioma !== "en") idioma = "pt";
+const aoTrocarIdioma = [];
+const bilingue = v => v && typeof v === "object" && "pt" in v;
+const tx = v => bilingue(v) ? (v[idioma] || v.pt) : (v ?? "");
+const temTexto = v => Boolean(bilingue(v) ? v.pt : v);
+function acompanhar(funcao) { funcao(); aoTrocarIdioma.push(funcao); }
+function mudarIdioma(novo) {
+  idioma = novo;
+  guarda.por("localStorage", "idioma", novo);
+  aoTrocarIdioma.forEach(f => f());
+}
+
+// cria um elemento: el("p", {class:"x"}, "texto", outroElemento)
+function el(tag, atributos, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(atributos || {})) {
+    if (v === false || v == null) continue;
+    if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (bilingue(v)) acompanhar(() => e.setAttribute(k, tx(v)));
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const f of filhos.flat(3)) {
+    if (f == null || f === false) continue;
+    if (bilingue(f)) {
+      const no = document.createTextNode("");
+      acompanhar(() => { no.data = tx(f); });
+      e.append(no);
+    } else e.append(f);
+  }
+  return e;
+}
+function svg(codigo) {
+  const t = document.createElement("template");
+  t.innerHTML = codigo;
+  return t.content.firstElementChild;
+}
+const traco = miolo => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${miolo}</svg>`;
+const ICONE = {
+  whats: traco('<path d="M3.5 20.5l1.2-4.3a8.6 8.6 0 1 1 3.2 3.1z"/><path d="M8.6 8.2c-.5 3.5 3.6 7.6 7.1 7.1l.6-1.8-2.2-1.2-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1.2-2.2z" fill="currentColor" stroke-width="1"/>'),
+  email: traco('<path d="M3 5.5h18v13H3zM3 6l9 7 9-7"/>'),
+  insta: traco('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8" fill="currentColor"/>'),
+};
+
+const semAcento = t => String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const apelido = t => semAcento(t).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const caminho = c => encodeURI(c).replace(/#/g, "%23").replace(/%25([0-9a-f]{2})/gi, "%$1");
+const linkDeRede = v => /(instagram|tiktok|drive\.google|youtube|youtu\.be)/i.test(v || "") && /^(https?:|www\.)/i.test(v);
+const primeiroNome = () => DADOS.nome.split(" ")[0];
+
+// ---------- espaços vazios, fotos ----------
+function lacuna(dica, arquivo, icone) {
+  return el("div", {class: "lacuna lacuna-midia"},
+    el("span", {class: "icone", "aria-hidden": "true"}, icone || "📷"),
+    dica && el("p", {}, dica),
+    arquivo && el("p", {class: "arquivo"}, arquivo));
+}
+const lacunaTexto = dica => el("span", {class: "lacuna lacuna-texto"}, "✎ ", dica);
+const ouLacuna = (valor, dica) => temTexto(valor) ? valor : lacunaTexto(dica);
+
+// Foto: tenta cada caminho da lista; se nenhum existir, vira espaço listrado
+function foto(caminhos, alt, dica, arquivo) {
+  const caixa = el("div", {style: "width:100%;height:100%"});
+  const fila = caminhos.filter(Boolean);
+  const tentar = () => {
+    const src = fila.shift();
+    if (!src) return caixa.replaceChildren(lacuna(dica, arquivo));
+    const img = el("img", {alt: alt || "", draggable: "false"});
+    img.addEventListener("error", tentar);
+    img.src = caminho(src);
+    caixa.replaceChildren(img);
+  };
+  tentar();
+  return caixa;
+}
+
+// ---------- contato ----------
+function linkWhats(mensagem) {
+  let numero = String(DADOS.whatsapp || "").replace(/\D/g, "");
+  if (!numero) return null;
+  if (numero.length <= 11) numero = "55" + numero;
+  return `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+}
+const linkEmail = (assunto, corpo) => `mailto:${DADOS.email}?subject=${encodeURIComponent(assunto)}` + (corpo ? "&body=" + encodeURIComponent(corpo) : "");
+const linkInsta = () => "https://www.instagram.com/" + String(DADOS.instagram).replace(/^@/, "") + "/";
+const mensagemPronta = () => tx({
+  pt: `Oi, ${primeiroNome()}! Vi seu portfólio e quero conversar sobre vídeos pra minha marca.`,
+  en: `Hi, ${primeiroNome()}! I saw your portfolio and I'd love to talk about videos for my brand.`,
+});
+const assuntoPronto = () => tx({pt: "Vídeos UGC pra minha marca", en: "UGC videos for my brand"});
+const saida = mensagem => linkWhats(mensagem) || linkEmail(assuntoPronto(), mensagem);
+// link de contato que acompanha o idioma
+function ligarContato(a) {
+  acompanhar(() => { a.href = saida(mensagemPronta()); });
+  if (DADOS.whatsapp) { a.target = "_blank"; a.rel = "noopener"; }
+  return a;
+}
+const iconeContato = () => svg(DADOS.whatsapp ? ICONE.whats : ICONE.email);
+const textoContato = () => DADOS.whatsapp ? {pt: "Chamar no WhatsApp", en: "Message me on WhatsApp"} : {pt: "Mandar um e-mail", en: "Send me an email"};
+const botaoContato = () => ligarContato(el("a", {class: "botao cheio"}, iconeContato(), textoContato()));
+
+// ---------- formulários ----------
+function campo(name, rotulo, extra = {}, classe = "") {
+  const {area, ...resto} = extra;
+  return el("label", {class: "campo " + classe}, el("span", {}, rotulo),
+    el(area ? "textarea" : "input", {name, required: true, ...resto}));
+}
+// Com Formspree preenchido, a mensagem chega no seu e-mail sem sair da página.
+// Sem Formspree, abre o WhatsApp com tudo o que a marca escreveu.
+function formulario(campos, textoBotao, montarMensagem, depois) {
+  const destino = String(DADOS.formspree || "").trim();
+  const botao = el("button", {class: "botao cheio", type: "submit"}, textoBotao);
+  const retorno = el("div", {class: "retorno", role: "status", tabindex: "-1", hidden: true});
+  const form = el("form", {class: "formulario"}, campos,
+    el("div", {class: "gotcha", "aria-hidden": "true"}, el("input", {name: "_gotcha", tabindex: "-1", autocomplete: "off"})),
+    botao, retorno);
+  const mostrar = (...conteudo) => { retorno.replaceChildren(...conteudo); retorno.hidden = false; };
+  const botaoSaida = mensagem => el("a", {class: "botao", href: saida(mensagem), target: "_blank", rel: "noopener"}, iconeContato(), textoContato());
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const dados = new FormData(form);
+    if (dados.get("_gotcha")) return;
+    const mensagem = montarMensagem(n => String(dados.get(n) || "").trim());
+    if (!destino) {
+      const endereco = saida(mensagem);
+      if (endereco.startsWith("mailto:")) location.href = endereco;
+      else window.open(endereco, "_blank", "noopener");
+      mostrar(el("p", {}, {
+        pt: "Sua mensagem está pronta. Agora é só apertar enviar na conversa que abriu. Se não abriu, use este botão:",
+        en: "Your message is ready. Just press send in the chat that opened. If it didn't open, use this button:"}), botaoSaida(mensagem));
+      depois && depois();
+      return;
+    }
+    botao.disabled = true;
+    retorno.hidden = true;
+    try {
+      const resposta = await fetch(/^https?:/.test(destino) ? destino : "https://formspree.io/f/" + destino,
+        {method: "POST", headers: {Accept: "application/json"}, body: dados});
+      if (!resposta.ok) throw new Error("Formspree respondeu " + resposta.status);
+      form.replaceChildren(retorno);
+      mostrar(el("p", {class: "deu-certo"}, {pt: "Recebi! Te chamo em breve.", en: "Got it! I'll be in touch soon."}));
+      retorno.focus({preventScroll: true});
+      depois && depois();
+    } catch (erro) {
+      botao.disabled = false;
+      mostrar(el("p", {}, {pt: "Não consegui enviar agora. Me chama direto por aqui:", en: "Something went wrong. Message me directly here:"}), botaoSaida(mensagem));
+    }
+  });
+  return form;
+}
+
+function montarConvite() {
+  const janela = $("convite");
+  janela.append(
+    el("h2", {id: "convite-titulo", tabindex: "-1", autofocus: true}, DADOS.convite.titulo),
+    el("p", {class: "apoio"}, DADOS.convite.texto),
+    formulario([
+      campo("nome", {pt: "Seu nome", en: "Your name"}, {autocomplete: "name"}),
+      campo("marca", {pt: "Nome da marca", en: "Brand name"}, {autocomplete: "organization"}),
+      campo("whatsapp", "WhatsApp", {type: "tel", autocomplete: "tel"}),
+      el("input", {type: "hidden", name: "assunto", value: "Quero a tabela de preços e pacotes"}),
+    ], DADOS.convite.botao, ler => tx({
+      pt: `Oi, ${primeiroNome()}! Eu sou ${ler("nome")}, da marca ${ler("marca")}. Quero receber sua tabela de preços e pacotes. Meu WhatsApp: ${ler("whatsapp")}`,
+      en: `Hi, ${primeiroNome()}! I'm ${ler("nome")} from ${ler("marca")}. I'd like your rates and packages. My WhatsApp: ${ler("whatsapp")}`})),
+    el("button", {class: "fecha", type: "button", "aria-label": {pt: "Fechar", en: "Close"}, onclick: () => janela.close()}, "✕"));
+  janela.addEventListener("click", e => { if (e.target === janela) janela.close(); });
+  janela.addEventListener("close", () => guarda.por("sessionStorage", "convite-visto", "1"));
+  // aparece sozinho uma vez por visita
+  if (DADOS.convite.abrirSozinho && !guarda.ler("sessionStorage", "convite-visto"))
+    setTimeout(() => { if (!document.querySelector("dialog[open]")) janela.showModal(); }, 1200);
+}
+const abrirConvite = () => $("convite").showModal();
+
+// ---------- vídeos ----------
+let videoAutomatico = null, automaticoVisivel = false, cartaDaFrente = 0;
+const tocarAutomatico = () => {
+  if (!videoAutomatico) return;
+  if (automaticoVisivel && cartaDaFrente === 0 && !$("player").open) videoAutomatico.play().catch(() => {});
+  else videoAutomatico.pause();
+};
+
+function quadroVideo(v, {dica, nomePadrao, automatico, aoFalhar}) {
+  const titulo = () => tx(v.titulo) || tx(nomePadrao);
+  const caixa = el("div", {});
+  const falhar = texto => {
+    if (automatico) videoAutomatico = null;
+    caixa.replaceChildren(el("div", {class: "quadro"}, lacuna(texto || dica, linkDeRede(v.video) ? "" : v.video, "🎬")));
+    aoFalhar && aoFalhar();
+  };
+  if (!v.video) { falhar(); return caixa; }
+  if (linkDeRede(v.video)) { falhar("Link de rede social não toca aqui: coloque o arquivo .mp4 deste vídeo"); return caixa; }
+
+  const video = el("video", {muted: true, loop: true, playsinline: true, preload: "metadata", poster: v.capa ? caminho(v.capa) : null, tabindex: "-1", "aria-hidden": "true"});
+  video.muted = true;
+  video.addEventListener("error", () => falhar());
+  const botao = el("button", {class: "quadro", type: "button", onclick: () => abrirPlayer(v.video, titulo(), tx(v.titulo) || tx({pt: nomePadrao.pt ?? nomePadrao}))},
+    video, el("span", {class: "toca", "aria-hidden": "true"}, "▶"));
+  acompanhar(() => botao.setAttribute("aria-label", tx({pt: "Assistir com som: ", en: "Watch with sound: "}) + titulo()));
+
+  if (automatico && !MENOS_MOVIMENTO) {
+    video.autoplay = true;
+    videoAutomatico = video;
+    new IntersectionObserver(([e]) => { automaticoVisivel = e.isIntersecting; tocarAutomatico(); }, {threshold: .35}).observe(botao);
+  } else if (TEM_MOUSE && !MENOS_MOVIMENTO) {
+    botao.addEventListener("mouseenter", () => video.play().catch(() => {}));
+    botao.addEventListener("mouseleave", () => video.pause());
+  }
+  video.src = caminho(v.video) + (v.capa ? "" : "#t=0.1");   // sem capa, mostra o primeiro quadro
+  caixa.append(botao);
+  return caixa;
+}
+
+function abrirPlayer(arquivo, titulo, nomeMetrica) {
+  const janela = $("player"), video = janela.querySelector("video");
+  document.querySelectorAll(".quadro video").forEach(x => x.pause());
+  janela.setAttribute("aria-label", "Vídeo: " + titulo);
+  video.src = caminho(arquivo);
+  janela.showModal();
+  document.documentElement.style.overflow = "hidden";
+  video.play().catch(() => {});
+  try {
+    if (window.umami) window.umami.track(("video-" + apelido(nomeMetrica)).slice(0, 50));
+  } catch (erro) { /* a métrica nunca quebra a página */ }
+}
+function prepararPlayer() {
+  const janela = $("player"), video = janela.querySelector("video"), fecha = $("fecha-player");
+  acompanhar(() => fecha.setAttribute("aria-label", tx({pt: "Fechar vídeo", en: "Close video"})));
+  janela.addEventListener("click", e => { if (e.target === janela) janela.close(); });
+  fecha.addEventListener("click", () => janela.close());
+  janela.addEventListener("close", () => {
+    video.pause();
+    video.removeAttribute("src");
+    video.load();
+    document.documentElement.style.overflow = "";
+    tocarAutomatico();
+  });
+}
+
+// ---------- carrossel (setas e arrastar) ----------
+function setas() {
+  return [el("button", {class: "seta", type: "button", "aria-label": {pt: "Anterior", en: "Previous"}}, "←"),
+          el("button", {class: "seta", type: "button", "aria-label": {pt: "Próximo", en: "Next"}}, "→")];
+}
+function ligarCarrossel(trilho, [volta, vai]) {
+  const suave = MENOS_MOVIMENTO ? "instant" : "smooth";
+  const passo = () => trilho.children.length > 1 ? trilho.children[1].offsetLeft - trilho.children[0].offsetLeft : trilho.clientWidth || 1;
+  const andar = lado => trilho.scrollBy({left: lado * passo() * Math.max(1, Math.floor(trilho.clientWidth / passo() + .1)), behavior: suave});
+  volta.addEventListener("click", () => andar(-1));
+  vai.addEventListener("click", () => andar(1));
+  const atualizar = () => {
+    volta.disabled = trilho.scrollLeft < 8;
+    vai.disabled = trilho.scrollLeft > trilho.scrollWidth - trilho.clientWidth - 8;
+  };
+  trilho.addEventListener("scroll", atualizar, {passive: true});
+  new ResizeObserver(atualizar).observe(trilho);
+
+  // arrastar com o mouse (no celular o deslize já é do próprio navegador)
+  let inicio = null, arrastou = false;
+  trilho.addEventListener("pointerdown", e => {
+    if (e.pointerType !== "mouse" || e.button) return;
+    inicio = {x: e.clientX, rolagem: trilho.scrollLeft};
+    arrastou = false;
+  });
+  addEventListener("pointermove", e => {
+    if (!inicio) return;
+    const d = e.clientX - inicio.x;
+    if (!arrastou && Math.abs(d) < 6) return;
+    arrastou = true;
+    trilho.classList.add("arrastando");
+    trilho.scrollTo({left: inicio.rolagem - d, behavior: "instant"});
+  });
+  const soltar = () => {
+    if (!inicio) return;
+    inicio = null;
+    if (!arrastou) return;
+    trilho.scrollTo({left: Math.round(trilho.scrollLeft / passo()) * passo(), behavior: suave});
+    setTimeout(() => { trilho.classList.remove("arrastando"); arrastou = false; }, 450);
+  };
+  addEventListener("pointerup", soltar);
+  addEventListener("pointercancel", soltar);
+  trilho.addEventListener("dragstart", e => e.preventDefault());
+  trilho.addEventListener("click", e => { if (arrastou) { e.preventDefault(); e.stopPropagation(); } }, true);
+}
+
+// ---------- abas ----------
+// paineis: [{id, nome, montar}]. Cada painel só é montado (e só baixa vídeos) quando abre.
+function abas(paineis, rotulo) {
+  const lista = el("div", {class: "abas", role: "tablist", "aria-label": rotulo});
+  const corpo = el("div", {});
+  const botoes = [];
+  const abrir = i => paineis.forEach((p, j) => {
+    const ativo = i === j;
+    botoes[j].setAttribute("aria-selected", ativo);
+    botoes[j].tabIndex = ativo ? 0 : -1;
+    p.caixa.hidden = !ativo;
+    if (ativo && !p.pronto) { p.pronto = true; p.caixa.append(p.montar()); animarEntrada(p.caixa); }
+  });
+  paineis.forEach((p, i) => {
+    botoes.push(el("button", {class: "aba", type: "button", role: "tab", id: "aba-" + p.id, "aria-controls": "painel-" + p.id, onclick: () => abrir(i)}, p.nome));
+    p.caixa = el("div", {role: "tabpanel", id: "painel-" + p.id, "aria-labelledby": "aba-" + p.id});
+  });
+  lista.addEventListener("keydown", e => {
+    const lado = {ArrowRight: 1, ArrowLeft: -1}[e.key];
+    if (!lado) return;
+    const novo = (botoes.indexOf(document.activeElement) + lado + botoes.length) % botoes.length;
+    abrir(novo);
+    botoes[novo].focus();
+  });
+  lista.append(...botoes);
+  corpo.append(...paineis.map(p => p.caixa));
+  abrir(0);
+  return {lista, corpo, abrir};
+}
+
+// ---------- faixas que rolam ----------
+function trilhoRolando(criarItens, quantidade, segundosPorItem, minimo, aoContrario) {
+  const vezes = Math.max(1, Math.ceil(minimo / quantidade));
+  const metade = copia => {
+    const grupo = [];
+    for (let i = 0; i < vezes; i++) grupo.push(...criarItens().map(li => {
+      if (copia || i) { li.classList.add("copia"); li.setAttribute("aria-hidden", "true"); }
+      return li;
+    }));
+    return el("ul", copia ? {class: "copia", "aria-hidden": "true"} : {}, grupo);
+  };
+  return el("div", {class: "trilho" + (aoContrario ? " volta" : ""), style: `--tempo:${Math.round(quantidade * vezes * segundosPorItem)}s`}, metade(false), metade(true));
+}
+
+// ---------- menu ----------
+function montarMenu() {
+  const link = (href, texto, classe) => el("a", {href, class: classe}, texto);
+  const links = el("nav", {class: "links", id: "links", "aria-label": {pt: "Seções", en: "Sections"}},
+    link("#sobre", {pt: "Sobre mim", en: "About"}, "so-portfolio"),
+    link("#videos", {pt: "Vídeos", en: "Videos"}, "so-portfolio"),
+    link("#nichos", {pt: "Nichos", en: "Niches"}, "so-portfolio"),
+    link("#servicos", {pt: "Serviços", en: "Services"}, "so-portfolio"),
+    link("#contato", {pt: "Contato", en: "Contact"}, "so-portfolio"),
+    link("#insights", "Insights", "so-portfolio destaque"),
+    link("#inicio", {pt: "← Portfólio", en: "← Portfolio"}, "so-insights destaque"),
+    link("#insights-sobre", {pt: "O que eu crio", en: "What I create"}, "so-insights"),
+    link("#insights-conteudos", {pt: "Conteúdos", en: "Top content"}, "so-insights"));
+
+  const troca = el("div", {class: "idioma", role: "group", "aria-label": "Idioma / Language"}, ["pt", "en"].map(l => {
+    const b = el("button", {type: "button", lang: l === "pt" ? "pt-BR" : "en", "aria-label": l === "pt" ? "Português" : "English", onclick: () => mudarIdioma(l)}, l.toUpperCase());
+    acompanhar(() => b.setAttribute("aria-pressed", idioma === l));
+    return b;
+  }));
+  const abre = el("button", {class: "botao abre-menu", type: "button", "aria-expanded": "false", "aria-controls": "links"}, "Menu");
+  const mudar = aberto => { links.classList.toggle("aberto", aberto); abre.setAttribute("aria-expanded", aberto); };
+  abre.addEventListener("click", () => mudar(!links.classList.contains("aberto")));
+  links.addEventListener("click", e => { if (e.target.closest("a")) mudar(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") mudar(false); });
+  document.addEventListener("click", e => { if (!e.target.closest(".menu")) mudar(false); });
+  const [primeiro, ...resto] = DADOS.nome.split(" ");
+  $("menu").append(el("a", {class: "logo", href: "#inicio"}, primeiro + " ", el("span", {}, resto.join(" "))), links, troca,
+    ligarContato(el("a", {class: "botao escuro falar"}, {pt: "Vamos conversar", en: "Let's talk"})), abre);
+}
+
+// ---------- seções do portfólio ----------
+function cabecalho(etiqueta, titulo, apoio, centro) {
+  return el("header", {class: centro ? "centro" : null}, etiqueta && el("span", {class: "pilula"}, etiqueta), el("h2", {class: "titulo"}, titulo), apoio && el("p", {class: "apoio"}, apoio));
+}
+
+const comentario = (c, classe) => el("figure", {class: "comentario " + classe},
+  el("img", {src: caminho(c.foto), alt: ""}),
+  el("div", {}, el("figcaption", {}, c.perfil, c.verificado && el("i", {class: "selo-azul", role: "img", "aria-label": "verificado"}, "✓")),
+    el("blockquote", {}, c.texto)));
+
+function montarCapa() {
+  $("capa").append(el("div", {class: "painel"},
+    el("div", {class: "texto"},
+      el("span", {class: "pilula"}, {pt: "UGC creator de ", en: "UGC creator · "}, DADOS.nichosResumo),
+      el("h1", {}, DADOS.saudacao),
+      el("p", {class: "frase"}, ouLacuna(DADOS.frase, "sua frase: o que você faz pela marca")),
+      el("div", {class: "botoes"},
+        el("a", {class: "botao cheio", href: "#videos"}, {pt: "Ver meus melhores vídeos", en: "See my best videos"}),
+        el("a", {class: "botao", href: "#contato"}, {pt: "Falar comigo", en: "Contact me"}))),
+    el("div", {class: "cena"},
+      el("div", {class: "foto-grande"}, foto([DADOS.fotoCapa], DADOS.nome, "Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível", DADOS.fotoCapa)),
+      DADOS.comentarios.slice(0, 2).map((c, i) => comentario(c, "c" + (i + 1))))));
+  $("faixa").append(trilhoRolando(() => DADOS.diferenciaisFaixa.map(t => el("li", {}, t)), DADOS.diferenciaisFaixa.length, 5, 10));
+}
+
+function montarSobre() {
+  $("sobre-conteudo").append(el("div", {class: "cartao"},
+    el("div", {class: "foto-fita"},
+      foto([DADOS.fotoSobre], DADOS.nome, "Você no dia a dia, em casa ou gravando", DADOS.fotoSobre),
+      el("span", {class: "pilula"}, DADOS.cidade)),
+    el("div", {},
+      el("span", {class: "pilula"}, {pt: "Sobre mim", en: "About me"}),
+      el("h2", {class: "titulo"}, {pt: "Prazer em te conhecer", en: "Nice to meet you"}),
+      el("div", {class: "quem"}, DADOS.sobreTexto.map(t => String(tx(t)).startsWith("LACUNA:") ? lacunaTexto(t.slice(7).trim()) : el("p", {}, t))),
+      el("ol", {class: "diferenciais"}, DADOS.diferenciais.map(d => el("li", {}, el("div", {}, el("b", {}, d.titulo), el("p", {}, d.texto))))))));
+}
+
+function montarPrincipais() {
+  const lista = DADOS.destaques.slice(0, 3), total = lista.length;
+  const contador = el("span", {class: "contador", "aria-live": "polite"});
+  const [volta, vai] = setas();
+  const cartas = lista.map((d, i) => {
+    const dentro = quadroVideo(d, {automatico: i === 0, nomePadrao: {pt: "destaque " + (i + 1), en: "highlight " + (i + 1)}, dica: "Os melhores na frente, não os mais recentes"});
+    const carta = el("div", {class: "carta"}, dentro);
+    carta.dentro = dentro;
+    carta.addEventListener("click", () => { if (i !== cartaDaFrente) mostrar(i); });
+    return carta;
+  });
+  const pilha = el("div", {class: "pilha"}, cartas);
+  const casos = lista.map((d, i) => el("article", {class: "caso"},
+    el("h3", {}, ouLacuna(d.titulo, `título do vídeo ${i + 1}`)),
+    el("p", {}, ouLacuna(d.texto, "conte sobre este vídeo: qual era o produto e o objetivo")),
+    el("div", {class: "pensei"}, el("h4", {}, {pt: "Como eu pensei esse conteúdo:", en: "How I came up with it:"}),
+      d.comoPensei.length ? el("ol", {}, d.comoPensei.map(c => el("li", {}, el("span", {}, c)))) : lacunaTexto("a ideia, o gancho e a estratégia, um passo por linha"))));
+  const mostrar = i => {
+    cartaDaFrente = (i + total) % total;
+    cartas.forEach((c, j) => {
+      const pos = (j - cartaDaFrente + total) % total;
+      c.className = "carta p" + pos;
+      c.dentro.inert = pos !== 0;
+    });
+    casos.forEach((c, j) => { c.hidden = j !== cartaDaFrente; });
+    contador.textContent = `0${cartaDaFrente + 1} / 0${total}`;
+    tocarAutomatico();
+  };
+  volta.addEventListener("click", () => mostrar(cartaDaFrente - 1));
+  vai.addEventListener("click", () => mostrar(cartaDaFrente + 1));
+  let toque = null;
+  pilha.addEventListener("touchstart", e => { toque = e.touches[0].clientX; }, {passive: true});
+  pilha.addEventListener("touchend", e => {
+    const d = e.changedTouches[0].clientX - toque;
+    if (Math.abs(d) > 45) mostrar(cartaDaFrente + (d < 0 ? 1 : -1));
+  });
+  $("principais").append(
+    cabecalho({pt: "Destaques", en: "Highlights"}, {pt: "Melhores conteúdos", en: "My best content"}),
+    el("div", {}, el("div", {class: "pilha-topo"}, contador, el("div", {class: "setas"}, volta, vai)), pilha),
+    el("div", {}, casos));
+  mostrar(0);
+}
+
+function montarNichos() {
+  const paineis = DADOS.nichos.map(n => ({id: apelido(tx({pt: n.nome.pt ?? n.nome})), nome: n.nome, montar: () => {
+    const quantos = el("span", {class: "quantos"});
+    const aviso = el("p", {class: "aviso"}, "mínimo 3 vídeos: com menos, tire o nicho");
+    let total = n.videos.length;
+    const contar = () => { quantos.textContent = String(total).padStart(2, "0"); aviso.hidden = total >= 3; };
+    const lista = n.videos.length ? n.videos : [{}];
+    if (!n.videos.length) total = 1;
+    const trilho = el("div", {class: "carrossel videos"}, lista.map((v, j) => el("figure", {class: "item"},
+      v.marca && el("span", {class: "marca"}, v.marca),
+      quadroVideo(v, {nomePadrao: {pt: `${n.nome.pt ?? n.nome} ${j + 1}`, en: `${n.nome.en ?? n.nome} ${j + 1}`}, dica: "Vídeo vertical deste nicho", aoFalhar: () => { total--; contar(); }}),
+      temTexto(v.titulo) && el("figcaption", {class: "legenda"}, v.titulo))));
+    const botoes = setas();
+    contar();
+    ligarCarrossel(trilho, botoes);
+    return el("div", {class: "nicho"}, el("div", {class: "nicho-topo"}, el("h3", {}, n.nome), quantos, el("div", {class: "setas"}, botoes)), aviso, trilho);
+  }}));
+  const a = abas(paineis, {pt: "Nichos", en: "Niches"});
+  $("nichos-conteudo").append(cabecalho({pt: "Navegue por nicho", en: "Browse by niche"}, {pt: "Conteúdo que eu criei", en: "Content I've created"}, {pt: "Escolha o nicho da sua marca e assista só ao que interessa.", en: "Pick your brand's niche and watch only what matters to you."}, true), a.lista, a.corpo);
+
+  // link com ?c=nome-do-nicho já abre a aba certa e rola até ela
+  const pedido = apelido(new URLSearchParams(location.search).get("c") || "");
+  if (!pedido) return null;
+  let i = paineis.findIndex(p => p.id === pedido);
+  if (i < 0) i = paineis.findIndex(p => p.id.startsWith(pedido + "-"));
+  if (i < 0) return null;
+  a.abrir(i);
+  return "nichos";
+}
+
+function montarFotos() {
+  $("fotos-conteudo").append(
+    cabecalho({pt: "Fotos criativas", en: "Creative photos"}, {pt: "Conteúdo além do vídeo", en: "Content beyond just video"}, null, true),
+    el("ul", {class: "mural"}, DADOS.fotos.map(f => el("li", {}, foto([f], {pt: "Foto criativa feita por mim", en: "Creative photo by me"}, "Foto criativa", f)))));
+}
+
+function montarServicos() {
+  $("servicos-conteudo").append(
+    el("div", {class: "vitrine"},
+      el("div", {class: "fundo", "aria-hidden": "true"}, Array.from({length: 7}, () => el("span", {}, {pt: "Serviços Serviços", en: "Services Services"}))),
+      el("div", {class: "foto"}, foto([DADOS.fotoServicos, DADOS.fotoSobre], DADOS.nome, "Uma foto sua animada, com expressão", DADOS.fotoServicos))),
+    el("div", {},
+      cabecalho({pt: "Serviços", en: "Services"}, {pt: "Como criar para a sua marca", en: "How we can create for your brand"}),
+      el("ol", {class: "lista-servicos"}, DADOS.servicos.map((s, i) => el("li", {}, el("i", {"aria-hidden": "true"}, "0" + (i + 1)), el("b", {}, s.nome), el("p", {}, s.texto))))));
+  $("formatos").append(el("div", {class: "formatos"}, DADOS.formatos.map(f => el("article", {class: "formato"},
+    el("h3", {}, f.nome), el("p", {}, f.texto), el("button", {class: "botao", type: "button", onclick: abrirConvite}, {pt: "Pedir valores", en: "Get rates"})))));
+}
+
+function montarContato() {
+  const externo = {target: "_blank", rel: "noopener"};
+  const email = el("a", {}, svg(ICONE.email), DADOS.email);
+  acompanhar(() => { email.href = linkEmail(assuntoPronto()); });
+  $("contato-conteudo").append(el("div", {class: "cartao"},
+    formulario([
+      campo("nome", {pt: "Nome", en: "Name"}, {autocomplete: "name", placeholder: {pt: "Seu nome", en: "Your name"}}, "meia"),
+      campo("email", "E-mail", {type: "email", autocomplete: "email", placeholder: {pt: "voce@marca.com", en: "you@brand.com"}}, "meia"),
+      campo("marca", {pt: "Marca ou empresa", en: "Brand or company"}, {autocomplete: "organization", placeholder: {pt: "Nome da marca", en: "Brand name"}}),
+      campo("orcamento", {pt: "Orçamento estimado", en: "Estimated budget"}, {placeholder: {pt: "Quanto pensa em investir", en: "What you plan to invest"}}),
+      campo("projeto", {pt: "Me conta sobre o projeto", en: "Tell me about the project"}, {area: true, placeholder: {pt: "Produto, formato, prazo, objetivo da campanha...", en: "Product, format, timeline, campaign goal..."}}),
+    ], {pt: "Enviar mensagem", en: "Send message"}, ler => tx({
+      pt: `Oi, ${primeiroNome()}! Vi seu portfólio.\n\nNome: ${ler("nome")}\nE-mail: ${ler("email")}\nMarca: ${ler("marca")}\nOrçamento: ${ler("orcamento")}\nProjeto: ${ler("projeto")}`,
+      en: `Hi, ${primeiroNome()}! I saw your portfolio.\n\nName: ${ler("nome")}\nEmail: ${ler("email")}\nBrand: ${ler("marca")}\nBudget: ${ler("orcamento")}\nProject: ${ler("projeto")}`})),
+    el("div", {class: "lado"},
+      el("h2", {class: "titulo"}, {pt: "Vamos criar juntos?", en: "Let's work together"}),
+      el("p", {class: "apoio"}, {pt: "Me conta um pouco sobre a sua marca e o seu objetivo. Se preferir, me chama direto por aqui:", en: "Tell me a bit about your brand and your goal. Or reach me directly here:"}),
+      el("div", {class: "canais"},
+        DADOS.whatsapp && ligarContato(el("a", {}, svg(ICONE.whats), DADOS.whatsapp)),
+        DADOS.instagram && el("a", {href: linkInsta(), ...externo}, svg(ICONE.insta), DADOS.instagram),
+        DADOS.email && email))));
+  $("rodape").append(el("b", {}, DADOS.nome), el("p", {}, {pt: "UGC creator · aluna da Rafa Chagas", en: "UGC creator · trained by Rafa Chagas"}));
+  $("fixos").append(
+    el("button", {class: "botao escuro", type: "button", onclick: abrirConvite}, {pt: "Preços e pacotes", en: "Rates and packages"}),
+    ligarContato(el("a", {class: "botao cheio whats", "aria-label": textoContato()}, iconeContato())));
+}
+
+// ---------- fade-in: cada parte surge quando entra na tela ----------
+const SURGE = [".capa .texto>*", ".cena .foto-grande", ".foto-fita", ".sobre .quem>*", ".sobre .titulo", ".sobre .cartao>div>.pilula", ".diferenciais li",
+  "section header>*", ".pilha-topo", ".pilha", ".principais .miolo>div:last-child", ".abas", ".nicho-topo", ".item", ".mural li", ".vitrine .foto", ".lista-servicos li", ".formato",
+  ".contato form", ".contato .lado>.titulo", ".contato .lado>.apoio", ".canais>*",
+  ".in-capa .miolo>div>*", ".leque li", ".sobre-insta", ".in-fim .miolo>div"].join(",");
+const olhoSurge = MENOS_MOVIMENTO || !("IntersectionObserver" in window) ? null : new IntersectionObserver(vistos => {
+  vistos.filter(v => v.isIntersecting).forEach((v, i) => {
+    olhoSurge.unobserve(v.target);
+    v.target.style.setProperty("--espera", Math.min(i, 6) * 90 + "ms");   // um depois do outro
+    v.target.classList.add("visto");
+  });
+}, {rootMargin: "0px 0px -7% 0px"});
+function animarEntrada(raiz) {
+  if (!olhoSurge) return;
+  raiz.querySelectorAll(SURGE).forEach(e => { if (!e.classList.contains("surge")) { e.classList.add("surge"); olhoSurge.observe(e); } });
+}
+addEventListener("animationend", e => { if (e.animationName === "surge") e.target.classList.remove("surge", "visto"); });
+
+// ---------- insights ----------
+let insightsPronto = false;
+function montarInsights() {
+  if (insightsPronto) return;
+  insightsPronto = true;
+  const I = DADOS.insights;
+  const secao = (id, classe, ...conteudo) => el("section", {id, class: classe}, el("div", {class: "miolo"}, conteudo));
+
+  // cada vídeo mostra uma prévia sem som e, no clique, abre o post no Instagram
+  const trilho = el("div", {class: "carrossel videos"}, I.conteudos.map(c => {
+    const video = el("video", {muted: true, loop: true, playsinline: true, preload: "none", poster: caminho(c.capa), src: caminho(c.video), tabindex: "-1", "aria-hidden": "true"});
+    video.muted = true;
+    const post = el("a", {class: "quadro post", href: c.link || linkInsta(), target: "_blank", rel: "noopener"},
+      video, el("span", {class: "no-insta"}, {pt: "Ver no Instagram ↗", en: "Watch on Instagram ↗"}), c.comentario && comentario(c.comentario, "post-c"));
+    if (TEM_MOUSE && !MENOS_MOVIMENTO) {
+      post.addEventListener("mouseenter", () => video.play().catch(() => {}));
+      post.addEventListener("mouseleave", () => video.pause());
+    }
+    return el("figure", {class: "item"}, post, el("figcaption", {class: "legenda"}, c.titulo));
+  }));
+  const botoes = setas();
+  ligarCarrossel(trilho, botoes);
+
+  $("insights").append(
+    secao(null, "in-capa",
+      el("div", {},
+        el("span", {class: "pilula"}, "UGC creator · Insights"),
+        el("h1", {}, {pt: "Conteúdo que faz a sua marca ", en: "Content that makes your brand "}, el("span", {class: "realce"}, {pt: "ser escolhida.", en: "the one they pick."})),
+        el("p", {class: "apoio"}, I.texto),
+        el("div", {class: "botoes"},
+          ligarContato(el("a", {class: "botao cheio"}, {pt: "Quero criar com você", en: "I want to work with you"})),
+          el("a", {class: "botao", href: "#inicio"}, {pt: "Ver meu portfólio completo", en: "See my full portfolio"}))),
+      el("ul", {class: "leque"}, I.fotos.map((f, i) => el("li", {}, foto([f], "", "foto " + (i + 1)))))),
+    secao("insights-sobre", "", el("div", {class: "sobre-insta"},
+      el("div", {}, el("span", {class: "pilula"}, DADOS.instagram), el("h2", {class: "titulo"}, I.sobre.titulo), el("p", {}, I.sobre.publico)),
+      el("ul", {}, I.sobre.temas.map(t => el("li", {}, el("div", {}, el("b", {}, t.nome), el("p", {}, t.texto))))))),
+    secao("insights-conteudos", "in-tops", cabecalho(null, {pt: "Conteúdos que mais performaram", en: "Top performing content"}), el("div", {class: "setas"}, botoes), trilho),
+    secao(null, "in-fim", el("div", {}, el("h2", {class: "titulo"}, {pt: "Curtiu? Bora criar o próximo vídeo da sua marca.", en: "Like it? Let's create your brand's next video."}),
+      el("div", {class: "botoes"}, botaoContato(), el("a", {class: "botao", href: "#inicio"}, {pt: "Ver portfólio completo", en: "See full portfolio"})))));
+}
+
+// ---------- troca entre portfólio e insights ----------
+function trocarVista(primeiraVez) {
+  const alvo = decodeURIComponent(location.hash.slice(1));
+  const insights = alvo.startsWith("insights");
+  const mudou = insights !== document.body.classList.contains("vista-insights");
+  document.body.classList.toggle("vista-insights", insights);
+  if (insights) montarInsights();
+  animarEntrada(document);
+  if (!mudou && !primeiraVez) return;
+  if (!alvo) { if (!primeiraVez) scrollTo({top: 0, behavior: "instant"}); return; }
+  if (alvo === "insights" || alvo === "inicio") scrollTo({top: 0, behavior: "instant"});
+  else irAte(alvo);
+}
+// a rolagem espera fontes e imagens, mas para se a pessoa já mexeu na página
+function irAte(id) {
+  let mexeu = false;
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach(t => addEventListener(t, () => { mexeu = true; }, {once: true, passive: true}));
+  const ir = () => { const e = $(id); if (e && !mexeu) e.scrollIntoView({behavior: "instant", block: "start"}); };
+  ir();
+  if (document.fonts) document.fonts.ready.then(ir);
+  addEventListener("load", ir);
+  // se algo acima mudar de altura enquanto carrega, acerta a posição de novo
+  const olho = new ResizeObserver(ir);
+  olho.observe(document.body);
+  setTimeout(() => olho.disconnect(), 6000);
+}
+
+function ligarMetricas() {
+  if (!DADOS.umami) return;
+  const s = document.createElement("script");
+  s.defer = true;
+  s.src = "https://cloud.umami.is/script.js";
+  s.setAttribute("data-website-id", DADOS.umami);
+  document.head.append(s);
+}
+
+function montarPagina() {
+  acompanhar(() => {
+    document.documentElement.lang = idioma === "en" ? "en" : "pt-BR";
+    document.title = DADOS.nome + tx({pt: " · portfólio UGC", en: " · UGC portfolio"});
+  });
+  prepararPlayer();
+  montarMenu();
+  montarCapa();
+  montarSobre();
+  montarPrincipais();
+  const nichoPedido = montarNichos();
+  montarFotos();
+  montarServicos();
+  montarContato();
+  montarConvite();
+  addEventListener("hashchange", () => trocarVista(false));
+  trocarVista(true);
+  if (nichoPedido && !location.hash) irAte(nichoPedido);
+  ligarMetricas();
+}
+
+
+/* ==========================================================
+   ✦✦✦  DADOS: MEXA SÓ DAQUI PRA BAIXO  ✦✦✦
+   - Troque só o que está entre aspas "assim".
+   - Texto com pt e en aparece conforme o botão PT/EN do topo.
+   - Campo vazio "" aparece como espaço listrado na página.
+   - Não apague vírgulas, chaves { } nem colchetes [ ].
+   ========================================================== */
+const DADOS = {
+
+  // Seu nome (se trocar, troque também no <title> e no og:title, no topo do arquivo)
+  nome: "Rafaela Soares",
+  saudacao: { pt: "Oie, eu sou a Rafa", en: "Hi, I'm Rafa" },
+  cidade: "Itajaí, SC",
+
+  // Contatos. WhatsApp com DDD
+  instagram: "@rafaelasoarescl",
+  whatsapp: "47 99960-3455",
+  email: "rafaasoares.contato@gmail.com",
+
+  // Endereço do site. Se mudar, troque também nas linhas og:url e og:image, no topo do arquivo.
+  site: "https://rafaelasoaress.github.io/ugc/",
+
+  // Formspree: com o endereço aqui (ex.: "https://formspree.io/f/abcdwxyz"), os formulários chegam no seu e-mail.
+  // Vazio = os formulários abrem o WhatsApp com a mensagem já escrita
+  formspree: "",
+
+  // ID do site no Umami (Website ID). Vazio = sem métricas de acesso
+  umami: "",
+
+  // CAPA
+  nichosResumo: { pt: "tech e educação, casa e decoração, saúde e bem-estar", en: "tech & education, home & decor, health & wellness" },
+  frase: {
+    pt: "Comunico o que a sua marca quer dizer e transformo isso em vídeos com uma edição e comunicação criativa que prende a atenção e converte.",
+    en: "I communicate what your brand wants to say and turn it into videos with creative editing and storytelling that hold attention and convert.",
+  },
+  // Frases curtas embaixo do texto da capa. Só informação real!
+
+  // Comentários reais que flutuam na capa (cabem 2)
+  comentarios: [
+    { perfil: "ugcinsight", verificado: true, foto: "midia/comentarios/ugcinsight.jpg", texto: { pt: "Amamos!!!", en: "We love it!!!" } },
+    { perfil: "espumasdebanho", foto: "midia/comentarios/espumasdebanho.jpg",
+      texto: { pt: "Amei demais esse roteiro! 🕯️✨ A gente é a Espumas de Banho, fazemos velas aromáticas artesanais — e agora quero muito ver esse vídeo acontecendo com uma vela nossa de verdade 👀 Te mandei uma mensagem no direct!",
+               en: "I loved this script so much! 🕯️✨ We're Espumas de Banho, we make handmade scented candles — and now I really want to see this video happen with a real candle of ours 👀 I sent you a DM!" } },
+  ],
+
+  // Faixa escura que roda embaixo da capa
+  diferenciaisFaixa: [
+    { pt: "Edição criativa", en: "Creative editing" },
+    { pt: "Comunicação espontânea", en: "Natural communication" },
+    { pt: "Roteiros estratégicos", en: "Strategic scripts" },
+    { pt: "Fotos criativas", en: "Creative photos" },
+  ],
+
+  // Janela que aparece quando a marca entra no site (uma vez por visita).
+  // abrirSozinho: false deixa só no botão "Preços e pacotes"
+  convite: {
+    abrirSozinho: true,
+    titulo: { pt: "Quer minha tabela de preços e opções de pacotes de conteúdo UGC?", en: "Want my rates and UGC content packages?" },
+    texto: { pt: "Preencha seus dados e eu te envio tudo pelo WhatsApp. 💌", en: "Leave your details and I'll send everything on WhatsApp. 💌" },
+    botao: { pt: "Eu quero", en: "Yes, please" },
+  },
+
+  // SUAS FOTOS. A de serviços é a que aparece em "Como criar para a sua marca"
+  fotoCapa:     "midia/capa.jpg",
+  fotoSobre:    "midia/sobre.jpg",
+  fotoServicos: "midia/servicos.jpg",
+
+  // SOBRE MIM: um parágrafo por linha.
+  // Linha que começa com LACUNA: aparece listrada. Troque pelo seu texto: { pt: "...", en: "..." }
+  sobreTexto: [
+    { pt: "Tenho 21 anos, sou de Itajaí (SC) e estou cursando Relações Públicas. Sou especialista em marketing de conteúdo e faço estudos independentes em neuromarketing e comportamento do consumidor, porque amo entender o que faz as pessoas se conectarem com uma marca.",
+      en: "I'm 21, from Itajaí, Brazil, and I'm studying Public Relations. I specialize in content marketing and do independent studies in neuromarketing and consumer behavior, because I love understanding what makes people connect with a brand." },
+    { pt: "Sou apaixonada por corrida e musculação, que fazem parte do meu estilo de vida e da minha rotina. E, quando sobra um tempinho, gosto de ler sobre marketing e romance.",
+      en: "I'm passionate about running and weight training, which are part of my lifestyle and routine. And when I have a little spare time, I like to read about marketing and romance." },
+  ],
+  diferenciais: [
+    { titulo: { pt: "Entendo quem compra", en: "I understand who's buying" }, texto: { pt: "Estudo o cliente da marca antes de pensar no roteiro.", en: "I study your customer before thinking about the script." } },
+    { titulo: { pt: "Roteiro e moodboard", en: "Script and moodboard" }, texto: { pt: "Com a cara da sua marca, antes de eu gravar.", en: "True to your brand, before I film." } },
+    { titulo: { pt: "Edição que prende", en: "Editing that holds attention" }, texto: { pt: "Uma edição criativa pensada para a sua marca.", en: "Creative editing designed for your brand." } },
+  ],
+
+  // SEUS 3 PRINCIPAIS VÍDEOS. O primeiro é o mais forte e toca sozinho.
+  // texto: sobre o vídeo | comoPensei: um passo por linha
+  destaques: [
+    { titulo: { pt: "Microfone", en: "Microphone" },
+      texto: { pt: "Um desafio de 1 minuto: provar que um bom microfone muda o vídeo, gravando num estacionamento barulhento, de longe, andando e até dançando.",
+               en: "A 1-minute challenge: proving that a good microphone changes a video, filming in a noisy parking lot, from a distance, walking and even dancing." },
+      video: "midia/nichos/tech-e-educacao/microfone.mp4", capa: "midia/nichos/tech-e-educacao/microfone.jpg",
+      comoPensei: [
+        { pt: "Comecei com um cronômetro na tela, pra dar vontade de ver se eu ia conseguir.", en: "I opened with a timer on screen, so people want to see if I'll make it." },
+        { pt: "Mostrei primeiro o problema: sem microfone, você fica presa perto do celular.", en: "I showed the problem first: without a microphone, you're stuck close to your phone." },
+        { pt: "Em vez de só falar que funciona, provei na prática, em vários ângulos e distâncias.", en: "Instead of just saying it works, I proved it, from several angles and distances." },
+      ] },
+    { titulo: "Mop",
+      texto: { pt: "Unboxing e teste real de um mop giratório 360°, pra quem quer passar pano sem molhar a mão nem carregar peso pela casa.",
+               en: "Unboxing and real test of a 360° spin mop, for anyone who wants to mop without getting their hands wet or carrying weight around the house." },
+      video: "midia/nichos/casa-e-decoracao/mop.mp4", capa: "midia/nichos/casa-e-decoracao/mop.jpg",
+      comoPensei: [
+        { pt: "Abri com uma dor que toda casa conhece: molhar a mão e se encher de produto só pra passar um pano.", en: "I opened with a pain every home knows: wet hands and too much product just to mop the floor." },
+        { pt: "Liguei cada parte do produto a um benefício: o cesto torce sozinho e o cabo fica na minha altura.", en: "I tied each part of the product to a benefit: the basket wrings itself and the handle adjusts to my height." },
+        { pt: "Deixei o teste pro final, embaixo do sofá e naquele canto difícil de limpar.", en: "I saved the test for last, under the sofa and in that hard-to-clean corner." },
+      ] },
+    { titulo: { pt: "Bolsa de academia", en: "Gym bag" },
+      texto: { pt: "Uma bolsa de treino mostrada na rotina de verdade, dentro da academia, com cada compartimento e o que vai em cada um.",
+               en: "A gym bag shown in a real routine, inside the gym, with every compartment and what goes in each one." },
+      video: "midia/nichos/saude-e-bem-estar/bolsa-de-academia.mp4", capa: "midia/nichos/saude-e-bem-estar/bolsa-de-academia.jpg",
+      comoPensei: [
+        { pt: "Comecei quebrando uma ideia comum: pra manter a rotina de treinos, disciplina não basta, organização também conta.", en: "I started by challenging a common idea: discipline isn't enough to keep a workout routine, organization counts too." },
+        { pt: "Mostrei o antes, com várias bolsas penduradas, pra pessoa se reconhecer na cena.", en: "I showed the before, carrying several bags at once, so people see themselves in the scene." },
+        { pt: "Guardei item por item na frente da câmera, pra mostrar que tudo cabe e fica separado.", en: "I packed item by item on camera, to show that everything fits and stays separate." },
+      ] },
+  ],
+
+  // NICHOS: uma aba por nicho, mínimo 3 vídeos em cada.
+  // Pra somar vídeos, copie uma linha e mude o número. marca: etiqueta em cima do vídeo (opcional)
+  // Links pra mandar nas plataformas: ?c=tech   ?c=casa   ?c=saude
+  nichos: [
+    {
+      nome: { pt: "Tech e educação", en: "Tech & education" },
+      videos: [
+        { titulo: "Canva", marca: "", video: "midia/nichos/tech-e-educacao/canva.mp4", capa: "midia/nichos/tech-e-educacao/canva.jpg" },
+        { titulo: "CapCut", marca: "", video: "midia/nichos/tech-e-educacao/capcut.mp4", capa: "midia/nichos/tech-e-educacao/capcut.jpg" },
+        { titulo: "Nubank", marca: "", video: "midia/nichos/tech-e-educacao/nubank.mp4", capa: "midia/nichos/tech-e-educacao/nubank.jpg" },
+        { titulo: { pt: "Microfone", en: "Microphone" }, marca: "", video: "midia/nichos/tech-e-educacao/microfone.mp4", capa: "midia/nichos/tech-e-educacao/microfone.jpg" },
+      ],
+    },
+    {
+      nome: { pt: "Casa e decoração", en: "Home & decor" },
+      videos: [
+        { titulo: { pt: "Aspirador de pó", en: "Vacuum cleaner" }, marca: "", video: "midia/nichos/casa-e-decoracao/aspirador.mp4", capa: "midia/nichos/casa-e-decoracao/aspirador.jpg" },
+        { titulo: { pt: "Colchão", en: "Mattress" }, marca: "", video: "midia/nichos/casa-e-decoracao/colchao.mp4", capa: "midia/nichos/casa-e-decoracao/colchao.jpg" },
+        { titulo: { pt: "Panela", en: "Cooking pot" }, marca: "", video: "midia/nichos/casa-e-decoracao/panela.mp4", capa: "midia/nichos/casa-e-decoracao/panela.jpg" },
+        { titulo: "Mop", marca: "", video: "midia/nichos/casa-e-decoracao/mop.mp4", capa: "midia/nichos/casa-e-decoracao/mop.jpg" },
+      ],
+    },
+    {
+      nome: { pt: "Saúde e bem-estar", en: "Health & wellness" },
+      videos: [
+        { titulo: { pt: "Bolsa de academia", en: "Gym bag" }, marca: "", video: "midia/nichos/saude-e-bem-estar/bolsa-de-academia.mp4", capa: "midia/nichos/saude-e-bem-estar/bolsa-de-academia.jpg" },
+        { titulo: "Pillow top", marca: "", video: "midia/nichos/saude-e-bem-estar/pillow-top.mp4", capa: "midia/nichos/saude-e-bem-estar/pillow-top.jpg" },
+        { titulo: "Pacco", marca: "", video: "midia/nichos/saude-e-bem-estar/pacco.mp4", capa: "midia/nichos/saude-e-bem-estar/pacco.jpg" },
+      ],
+    },
+  ],
+
+  // FOTOS CRIATIVAS do painel escuro (pra somar, copie uma linha)
+  fotos: [
+    "midia/fotos/1.jpg",
+    "midia/fotos/2.jpg",
+    "midia/fotos/3.jpg",
+    "midia/fotos/4.jpg",
+    "midia/fotos/5.jpg",
+  ],
+
+  // SERVIÇOS
+  servicos: [
+    { nome: { pt: "Conteúdo Gerado pelo Usuário Orgânico", en: "Organic UGC" },
+      texto: { pt: "Reels, TikTok, Stories e conteúdo para o perfil da marca.", en: "Reels, TikTok, Stories and content for your brand's profile." } },
+    { nome: { pt: "Desempenho e ADS", en: "Performance & ads" },
+      texto: { pt: "Criativos para anúncios Meta, anúncios do TikTok e anúncios do YouTube.", en: "Creatives for Meta, TikTok and YouTube ads." } },
+    { nome: { pt: "Loja TikTok", en: "TikTok Shop" },
+      texto: { pt: "Vídeos de produtos criados para descoberta e conversão.", en: "Product videos made for discovery and conversion." } },
+    { nome: { pt: "Conteúdo de comércio eletrônico", en: "E-commerce content" },
+      texto: { pt: "Vídeos, demonstrações, unboxing, fotos e vídeos de produtos.", en: "Videos, demos, unboxing, product photos and clips." } },
+  ],
+
+  // TRÊS FORMAS DE CONTRATAR (o botão abre a janela de preços)
+  formatos: [
+    { nome: { pt: "Vídeo único", en: "Single video" }, texto: { pt: "Um vídeo pra testar a ideia ou lançar um produto.", en: "One video to test an idea or launch a product." } },
+    { nome: { pt: "Teste de ganchos", en: "Hook testing" }, texto: { pt: "O mesmo vídeo com começos diferentes, pra descobrir qual prende mais.", en: "The same video with different openings, to find the one that holds attention." } },
+    { nome: { pt: "Pacote de conteúdo", en: "Content bundle" }, texto: { pt: "Vários vídeos e fotos pra alimentar o perfil e os anúncios.", en: "Several videos and photos for your profile and ads." } },
+  ],
+
+  // INSIGHTS: só números REAIS, tirados do painel de cada rede.
+  // Link direto pra mandar pra marca: o endereço do site com #insights no fim
+  insights: {
+    texto: { pt: "Um pouco do que eu crio no meu Instagram e dos vídeos que mais deram certo por lá.", en: "A bit of what I create on my Instagram and the videos that did best there." },
+    fotos: ["midia/insights/foto-1.jpg", "midia/insights/foto-2.jpg", "midia/insights/foto-3.jpg", "midia/insights/foto-4.jpg"],
+    // Caixa de texto que cresce ao passar o mouse
+    sobre: {
+      titulo: { pt: "O que você encontra no meu Instagram", en: "What you'll find on my Instagram" },
+      publico: { pt: "Eu falo com quem cria conteúdo, com quem está começando no UGC e com marcas que querem ideias novas pros seus vídeos. Tudo de um jeito simples, mostrando como eu faço de verdade.",
+                 en: "I talk to content creators, to people starting out in UGC and to brands looking for fresh video ideas. All in a simple way, showing how I really do it." },
+      temas: [
+        { nome: { pt: "Inteligência artificial na prática", en: "AI in practice" }, texto: { pt: "O que eu já aprendi e ainda estou aprendendo com o Claude, e as ferramentas que eu uso.", en: "What I've learned and am still learning with Claude, and the tools I use." } },
+        { nome: { pt: "Construindo um portfólio do zero", en: "Building a portfolio from scratch" }, texto: { pt: "Os bastidores reais, com os acertos e o caos das gravações.", en: "The real behind the scenes, with the wins and the filming chaos." } },
+        { nome: { pt: "Como eu criaria um vídeo UGC", en: "How I'd create a UGC video" }, texto: { pt: "Pego uma marca ou um produto e mostro a ideia, o gancho e o roteiro.", en: "I take a brand or product and show the idea, the hook and the script." } },
+        { nome: { pt: "Referências e ideias", en: "References and ideas" }, texto: { pt: "Vídeos que eu salvei pra me inspirar e o que dá pra aprender com cada um.", en: "Videos I saved for inspiration and what we can learn from each one." } },
+      ],
+    },
+    // CONTEÚDOS QUE MAIS PERFORMARAM. link: endereço do post no Instagram (vazio = abre o seu perfil)
+    conteudos: [
+      { titulo: { pt: "Como eu criaria um vídeo UGC de vela aromática", en: "How I'd create a UGC video for a scented candle" },
+        link: "https://www.instagram.com/rafaelasoarescl/reel/Dg8ehtJMXqZ/", video: "midia/insights/vela-aromatica.mp4", capa: "midia/insights/vela-aromatica.jpg",
+        comentario: { perfil: "jennylemosugc", verificado: true, foto: "midia/comentarios/jennylemosugc.jpg", texto: { pt: "Adorei, já deu vontade de comprar umas velas 😂", en: "Loved it, now I want to buy some candles 😂" } } },
+      { titulo: { pt: "Série com o Claude: episódio 3", en: "Series with Claude: episode 3" },
+        link: "https://www.instagram.com/rafaelasoarescl/reel/DgOPCSGMDf6/", video: "midia/insights/serie-claude-ep3.mp4", capa: "midia/insights/serie-claude-ep3.jpg",
+        comentario: { perfil: { pt: "Série em 5 episódios", en: "5-episode series" }, foto: "midia/comentarios/serie-claude.jpg", texto: { pt: "1,8 mil visualizações no ep. 1 e 1,6 mil no ep. 4", en: "1.8K views on ep. 1 and 1.6K on ep. 4" } } },
+      { titulo: { pt: "Construindo meu portfólio do zero: episódio 2", en: "Building my portfolio from scratch: episode 2" },
+        link: "https://www.instagram.com/rafaelasoarescl/reel/Dg0wK2tstqw/", video: "midia/insights/portfolio-do-zero-ep2.mp4", capa: "midia/insights/portfolio-do-zero-ep2.jpg",
+        comentario: { perfil: "femello.marques", foto: "midia/comentarios/femello.marques.jpg", texto: { pt: "ADOREIII. Estou louca para ver o resultado desse vídeo 💗", en: "LOVED IT. I can't wait to see how this video turns out 💗" } } },
+      { titulo: { pt: "Coisas que eu salvei pra me inspirar", en: "Things I saved for inspiration" },
+        link: "https://www.instagram.com/rafaelasoarescl/reel/DgBXGCIM-sA/", video: "midia/insights/coisas-que-salvei.mp4", capa: "midia/insights/coisas-que-salvei.jpg",
+        comentario: { perfil: "andrade_ju7", foto: "midia/comentarios/andrade_ju7.jpg", texto: { pt: "Amiga sua edição também está impecável eu amei!!", en: "Girl, your editing is flawless too, I loved it!!" } } },
+    ],
+  },
+};
+
+montarPagina();
+</script>
+</body>
+</html>
