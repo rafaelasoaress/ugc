@@ -594,6 +594,8 @@ const tocarAutomatico = () => {
   else videoAutomatico.pause();
 };
 
+// os vídeos só começam a baixar depois da página pronta: ela abre mais rápido e a visita é contada logo
+const depoisDeCarregar = f => document.readyState === "complete" ? f() : addEventListener("load", f, {once: true});
 function quadroVideo(v, {dica, nomePadrao, automatico, aoFalhar}) {
   const titulo = () => tx(v.titulo) || tx(nomePadrao);
   const caixa = el("div", {});
@@ -620,7 +622,7 @@ function quadroVideo(v, {dica, nomePadrao, automatico, aoFalhar}) {
     botao.addEventListener("mouseenter", () => video.play().catch(() => {}));
     botao.addEventListener("mouseleave", () => video.pause());
   }
-  video.src = caminho(v.video) + (v.capa ? "" : "#t=0.1");   // sem capa, mostra o primeiro quadro
+  depoisDeCarregar(() => { video.src = caminho(v.video) + (v.capa ? "" : "#t=0.1"); });   // sem capa, mostra o primeiro quadro
   caixa.append(botao);
   return caixa;
 }
